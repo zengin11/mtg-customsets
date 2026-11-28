@@ -1,13 +1,98 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-02</releasedate>
+        <set> v1.4<releasedate>2026-11-28</releasedate>
             <name>Z11</name>
             <longname>Zengin11 Misc Customs</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
+        <card>
+            <name>Eost, Depths' Arbiter</name>
+            <text>Your opponents can play this card from the command zone. Put it into the command zone if it would leave the battlefield.
+Assist
+Defender, flying, ward {3}
+Cards can't leave graveyards.
+Warring Triad</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}</manacost>
+                <cmc>4</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Angel</type>
+                <pt>0/7</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/kgmFnDV8/Eost-Depths-Arbiter-png.png" picurl_large="https://i.ibb.co/8DYV3xn5/Eost-Depths-Arbiter-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Ghara, Seas' Resurgence</name>
+            <text>Ward—Each player mills three cards.
+{2}, {t}: Exile Ghara from the battlefield and a card named Kalarak, Storm's Roil from your graveyard. Meld them into Kalaghar, Nature's Fury.
+Warring Triad  (You can have three commanders if each has this ability.) </text>
+            <prop>
+                <layout>transform</layout>
+                <side>front</side>
+                <manacost>{2}{g}{u}</manacost>
+                <cmc>4</cmc>
+                <colors>UG</colors>
+                <coloridentity>UG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Turtle</type>
+                <pt>5/7</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/QFGKLbvx/Ghara-Seas-Resurgence-png.png" picurl_large="https://i.ibb.co/7JF1PYt0/Ghara-Seas-Resurgence-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            <related attach="transform">Kalarak, Storms' Roil</related>
+            </card>
+        <card>
+            <name>Kalaghar, Nature's Fury</name>
+            <text>Reach, indestructible, haste
+Ward—Sacrifice two lands.
+Whenever Kalaghar attacks, mill four cards, then exile up to four cards from your graveyard. Copy any cards exiled this way. You may play the copies without paying their mana costs.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elemental Turtle</type>
+                <pt>8/8</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/kgmmTs4m/Kalaghar-Nature-s-Fury-png.png" picurl_large="https://i.ibb.co/SXffg4tf/Kalaghar-Nature-s-Fury-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Hexdrink</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/Xxr48Kmc/Hexdrink-png.png" picurl_large="https://i.ibb.co/YBFWZ1vH/Hexdrink-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
         <card>
             <name>Kyodai, The Veil Sundered</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
@@ -82,6 +167,44 @@
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/zq7VTch/Soul-of-Slumbering-Chimes-png.png" picurl_large="https://i.ibb.co/zq7VTch/Soul-of-Slumbering-Chimes-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Failure to Thrive</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/MyRwTPvT/Failure-to-Thrive-png.png" picurl_large="https://i.ibb.co/7xGMcrfc/Failure-to-Thrive-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Spark of Denial</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/XrgDQ3Zf/Spark-of-Denial-png.png" picurl_large="https://i.ibb.co/bMZF02gj/Spark-of-Denial-png.png">Z11</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -218,6 +341,25 @@
             <tablerow>1</tablerow>
             </card>
         <card>
+            <name>Tokashiki, Of Infinite Hands</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/QBvY0mm/Tokashiki-Of-Infinite-Hands-png.png" picurl_large="https://i.ibb.co/yTFg2ss/Tokashiki-Of-Infinite-Hands-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Impassioned Forum</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
             <prop>
@@ -272,6 +414,25 @@
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/F4ZrZnQM/Impending-Order-png.png" picurl_large="https://i.ibb.co/F4ZrZnQM/Impending-Order-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Rescind Authorization</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/vg2pFJ9/Rescind-Authorization-png.png" picurl_large="https://i.ibb.co/YYvmCtg/Rescind-Authorization-png.png">Z11</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -351,101 +512,6 @@
             <tablerow>1</tablerow>
             </card>
         <card>
-            <name>Hexdrink</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/Xxr48Kmc/Hexdrink-png.png" picurl_large="https://i.ibb.co/YBFWZ1vH/Hexdrink-png.png">Z11</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Failure to Thrive</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/MyRwTPvT/Failure-to-Thrive-png.png" picurl_large="https://i.ibb.co/7xGMcrfc/Failure-to-Thrive-png.png">Z11</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Spark of Denial</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/XrgDQ3Zf/Spark-of-Denial-png.png" picurl_large="https://i.ibb.co/bMZF02gj/Spark-of-Denial-png.png">Z11</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Tokashiki, Of Infinite Hands</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/QBvY0mm/Tokashiki-Of-Infinite-Hands-png.png" picurl_large="https://i.ibb.co/yTFg2ss/Tokashiki-Of-Infinite-Hands-png.png">Z11</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Rescind Authorization</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/vg2pFJ9/Rescind-Authorization-png.png" picurl_large="https://i.ibb.co/YYvmCtg/Rescind-Authorization-png.png">Z11</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
             <name>Life-Changing Climb</name>
             <text>Target creature gains flying and double strike until end of turn.
 As long as this spell is on the stack, any player may pay {2} to transfem it.  (It's like transform, but it turns spells into permanents without resolving.) </text>
@@ -486,6 +552,50 @@ As long as this spell is on the stack, any player may pay {2} to transfem it.  (
             <tablerow>1</tablerow>
             <related attach="transform">Life-Changing Climb</related>
             <related>Food Token</related>
+            </card>
+        <card>
+            <name>Kalarak, Storms' Roil</name>
+            <text>Flying, haste
+Whenever Kalarak attacks, put a -1/-1 counter on it. Mill two cards. You may play one of them this turn.
+Warring Triad  (You can have three commanders if each has this ability.) </text>
+            <prop>
+                <layout>transform</layout>
+                <side>back</side>
+                <manacost>{1}{u}{r}</manacost>
+                <cmc>3</cmc>
+                <colors>UR</colors>
+                <coloridentity>UR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Elemental</type>
+                <pt>4/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/r22J22Dr/Kalarak-Storms-Roil-png.png" picurl_large="https://i.ibb.co/F44t44RT/Kalarak-Storms-Roil-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            <related attach="transform">Ghara, Seas' Resurgence</related>
+            </card>
+        <card>
+            <name>Kalarak, Storms' Roil</name>
+            <text>Flying, haste
+Whenever Kalarak attacks, put a -1/-1 counter on it. Mill two cards. You may play one of them this turn.
+Warring Triad  (You can have three commanders if each has this ability.) </text>
+            <prop>
+                <layout>transform</layout>
+                <side>back</side>
+                <manacost>{1}{u}{r}</manacost>
+                <cmc>3</cmc>
+                <colors>UR</colors>
+                <coloridentity>UR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Elemental</type>
+                <pt>4/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/r22J22Dr/Kalarak-Storms-Roil-png.png" picurl_large="https://i.ibb.co/F44t44RT/Kalarak-Storms-Roil-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            <related attach="transform">Ghara, Seas' Resurgence</related>
             </card>
         </cards>
     </cockatrice_carddatabase>

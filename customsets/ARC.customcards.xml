@@ -1,13 +1,91 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-09-01</releasedate>
+        <set> v1.4<releasedate>2026-11-28</releasedate>
             <name>ARC</name>
             <longname>Arcane</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
+        <card>
+            <name>Mel Medarda, Benefactor</name>
+            <text>If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.
+Whenever another artifact or creature you control dies, target opponent loses 1 life and you gain 1 life.
+Partner—State</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{2}{w}{b}</manacost>
+                <cmc>4</cmc>
+                <colors>WB</colors>
+                <coloridentity>WB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Noble</type>
+                <pt>2/5</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/DgsKz6X6/Mel-Medarda-Benefactor-png.png" picurl_large="https://i.ibb.co/dJ1Kj393/Mel-Medarda-Benefactor-png.png">ARC</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Command Tower</name>
+            <text>{T}: Add one mana of any color in your commander's color identity.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Land</maintype>
+                <type>Land</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/bR686c58/Command-Tower-png.png" picurl_large="https://i.ibb.co/0VndnHyd/Command-Tower-png.png">ARC</set>
+            <tablerow>0</tablerow>
+            </card>
+        <card>
+            <name>Powerstone</name>
+            <text>{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Powerstone</maintype>
+                <type>Token Artifact — Powerstone</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/6RcdjJft/Powerstone-png.png" picurl_large="https://i.ibb.co/VW0KfpPC/Powerstone-png.png">ARC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Mutagen</name>
+            <text>{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Mutagen</maintype>
+                <type>Token Artifact — Mutagen</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/rG5zpkf8/Mutagen-png.png" picurl_large="https://i.ibb.co/27cCMqYV/Mutagen-png.png">ARC</set>
+            <tablerow>1</tablerow>
+            </card>
         <card>
             <name>Marcus, Corrupt Sheriff</name>
             <text>Mobilize 2
@@ -112,27 +190,6 @@ Noncreature artifact tokens you control are Equipment in addition to their other
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/twm1kb8m/Ekko-Firelight-Leader-png.png" picurl_large="https://i.ibb.co/twm1kb8m/Ekko-Firelight-Leader-png.png">ARC</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Mel Medarda, Benefactor</name>
-            <text>If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.
-Whenever another creature or artifact you control dies, target opponent loses 1 life and you gain 1 life.
-Partner—State</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{2}{w}{b}</manacost>
-                <cmc>4</cmc>
-                <colors>WB</colors>
-                <coloridentity>WB</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Noble</type>
-                <pt>2/5</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/RTnKKZWT/Mel-Medarda-Benefactor-png.png" picurl_large="https://i.ibb.co/RTnKKZWT/Mel-Medarda-Benefactor-png.png">ARC</set>
             <tablerow>2</tablerow>
             </card>
         <card>

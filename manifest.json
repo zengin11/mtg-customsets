@@ -3,13 +3,16 @@
     "ARC": {
       "Ambessa, Matriarch of War": "2026-09-02T01:02:03Z",
       "Caitlyn Kiramman, Enforcer": "2026-09-02T01:02:03Z",
+      "Command Tower": "2026-11-28T21:43:36Z",
       "Ekko, Firelight Leader": "2026-09-02T01:02:03Z",
       "Grayson, Piltover Chief": "2026-09-02T01:02:03Z",
       "Heimerdinger, Guarded Inventor": "2026-09-02T01:02:03Z",
       "Jayce, Hextech Pioneer": "2026-09-02T01:02:03Z",
       "Jinx, Loose Cannon": "2026-09-02T01:02:03Z",
       "Marcus, Corrupt Sheriff": "2026-09-02T01:02:03Z",
-      "Mel Medarda, Benefactor": "2026-09-02T01:02:03Z",
+      "Mel Medarda, Benefactor": "2026-11-28T21:43:36Z",
+      "Mutagen": "2026-11-28T21:43:36Z",
+      "Powerstone": "2026-11-28T21:43:36Z",
       "Sevica, The Right Hand": "2026-09-02T01:02:03Z",
       "Silco, Undercity Kingpin": "2026-09-02T01:02:03Z",
       "Sky Young, Promising Researcher": "2026-09-02T01:02:03Z",
@@ -889,6 +892,15 @@
       "The Hail Mary": "2026-10-07T16:05:19Z",
       "Uthros, Titanic Godcore (Adrian, Storm of Salvation)": "2026-10-06T19:21:46Z"
     },
+    "SAC": {
+      "Arcane Signet": "2026-11-28T21:44:16Z",
+      "Commander's Sphere": "2026-11-28T21:44:16Z",
+      "Lightning Greaves": "2026-11-28T21:44:16Z",
+      "Navigation Orb": "2026-11-28T21:44:16Z",
+      "Sol Ring": "2026-11-28T21:44:16Z",
+      "Swiftfoot Boots": "2026-11-28T21:44:16Z",
+      "Swords to Plowshares": "2026-11-28T21:44:16Z"
+    },
     "SLA": {},
     "STS": {
       "Osty, Helping Hand": "2026-11-28T18:52:54Z",
@@ -963,15 +975,19 @@
       "Calculus of War": "2026-09-02T01:02:03Z",
       "Chroma, Radiant Prismatist": "2026-09-02T01:02:03Z",
       "Court of Law": "2026-09-02T01:02:03Z",
+      "Eost, Depths' Arbiter": "2026-11-28T21:44:45Z",
       "Everyone's Gone Home": "2026-09-02T01:02:03Z",
       "Failure to Thrive": "2026-11-02T22:40:15Z",
       "Generous Fleshgrafter": "2026-09-02T01:02:03Z",
+      "Ghara, Seas' Resurgence": "2026-11-28T21:44:45Z",
       "Grounded Lightning": "2026-09-02T01:02:03Z",
       "Hexdrink": "2026-11-02T22:40:15Z",
       "Impassioned Forum": "2026-09-02T01:02:03Z",
       "Impending Order": "2026-09-02T01:02:03Z",
       "It That Slaps Your Face": "2026-09-02T01:02:03Z",
       "Jeskai Secrets": "2026-09-02T01:02:03Z",
+      "Kalaghar, Nature's Fury": "2026-11-28T21:44:45Z",
+      "Kalarak, Storms' Roil": "2026-11-28T21:44:45Z",
       "Kyodai, The Veil Sundered": "2026-09-02T01:02:03Z",
       "Life-Changing Climb": "2026-11-02T22:40:15Z",
       "Murderous Rage": "2026-09-02T01:02:03Z",
@@ -988,7 +1004,7 @@
   },
   "sets": {
     "ARC": {
-      "updated": "2026-09-02T01:02:03Z"
+      "updated": "2026-11-28T21:43:36Z"
     },
     "BTL": {
       "updated": "2026-10-16T02:05:36Z"
@@ -1005,6 +1021,9 @@
     "PHM": {
       "updated": "2026-10-08T21:39:48Z"
     },
+    "SAC": {
+      "updated": "2026-11-28T21:44:16Z"
+    },
     "SLA": {
       "updated": "2026-06-05T04:24:49Z"
     },
@@ -1018,10 +1037,10 @@
       "updated": "2026-11-28T18:54:21Z"
     },
     "Z11": {
-      "updated": "2026-11-02T22:40:15Z"
+      "updated": "2026-11-28T21:44:45Z"
     }
   },
   "site_info": {
-    "updated": "2026-11-03T18:14:47Z"
+    "updated": "2026-11-28T21:42:01Z"
   }
 }

@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version="4">
+    <sets>
+        <set> v1.4<releasedate>2026-11-28</releasedate>
+            <name>SAC</name>
+            <longname>Stormlight Archive Commander</longname>
+            <settype>Custom</settype>
+            </set>
+        </sets>
+    <cards>
+        <card>
+            <name>Arcane Signet</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/wx28m97/Arcane-Signet-png.png" picurl_large="https://i.ibb.co/RVJtwxN/Arcane-Signet-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Lightning Greaves</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/r2SrvScm/Lightning-Greaves-png.png" picurl_large="https://i.ibb.co/chHnxHC1/Lightning-Greaves-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Swords to Plowshares</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/4ZNHy9M1/Swords-to-Plowshares-png.png" picurl_large="https://i.ibb.co/qM1vGX9J/Swords-to-Plowshares-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Swiftfoot Boots</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/1fB9cnFd/Swiftfoot-Boots-png.png" picurl_large="https://i.ibb.co/8DGjkB1d/Swiftfoot-Boots-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Navigation Orb</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/TxVpQvgS/Navigation-Orb-png.png" picurl_large="https://i.ibb.co/zTyj3n4Y/Navigation-Orb-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Sol Ring</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/HDjs91fQ/Sol-Ring-png.png" picurl_large="https://i.ibb.co/rGVSXTRJ/Sol-Ring-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Commander's Sphere</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/1thTH0z6/Commander-s-Sphere-png.png" picurl_large="https://i.ibb.co/XrNtmWY8/Commander-s-Sphere-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        </cards>
+    </cockatrice_carddatabase>

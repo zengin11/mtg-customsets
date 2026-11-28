@@ -551,7 +551,7 @@
     }
   },
   "arcane signet": {
-    "default": "JJK",
+    "default": "SAC",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -568,6 +568,14 @@
         "name": "Arcane Signet",
         "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
         "type_line": "Artifact"
+      },
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/wx28m97/Arcane-Signet-png.png"
+        },
+        "name": "Arcane Signet",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },
@@ -1908,8 +1916,16 @@
     }
   },
   "command tower": {
-    "default": "KPDH",
+    "default": "ARC",
     "printings": {
+      "ARC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/bR686c58/Command-Tower-png.png"
+        },
+        "name": "Command Tower",
+        "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+        "type_line": "Land"
+      },
       "KPDH": {
         "image_uris": {
           "large": "https://i.ibb.co/9mCFZFKC/Command-Tower-png.png"
@@ -1960,7 +1976,7 @@
     }
   },
   "commander's sphere": {
-    "default": "KPDH",
+    "default": "SAC",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -1969,6 +1985,14 @@
         "name": "Commander's Sphere",
         "oracle_text": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
         "type_line": "Artifact"
+      },
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/1thTH0z6/Commander-s-Sphere-png.png"
+        },
+        "name": "Commander's Sphere",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },
@@ -3079,6 +3103,21 @@
       }
     }
   },
+  "eost, depths' arbiter": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/kgmFnDV8/Eost-Depths-Arbiter-png.png"
+        },
+        "name": "Eost, Depths' Arbiter",
+        "oracle_text": "Your opponents can play this card from the command zone. Put it into the command zone if it would leave the battlefield.\nAssist\nDefender, flying, ward {3}\nCards can't leave graveyards.\nWarring Triad",
+        "power": "0",
+        "toughness": "7",
+        "type_line": "Legendary Creature — Elder Angel"
+      }
+    }
+  },
   "everdream": {
     "default": "KPDH",
     "printings": {
@@ -3688,6 +3727,37 @@
         "power": "2",
         "toughness": "2",
         "type_line": "Legendary Creature — Human Sorcerer"
+      }
+    }
+  },
+  "ghara, seas' resurgence": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "card_faces": [
+          {
+            "image_uris": {
+              "large": "https://i.ibb.co/QFGKLbvx/Ghara-Seas-Resurgence-png.png"
+            },
+            "name": "Ghara, Seas' Resurgence",
+            "oracle_text": "Ward—Each player mills three cards.\n{2}, {t}: Exile Ghara from the battlefield and a card named Kalarak, Storm's Roil from your graveyard. Meld them into Kalaghar, Nature's Fury.\nWarring Triad  (You can have three commanders if each has this ability.) ",
+            "power": "5",
+            "toughness": "7",
+            "type_line": "Legendary Creature — Elder Turtle"
+          },
+          {
+            "image_uris": {
+              "large": "https://i.ibb.co/r22J22Dr/Kalarak-Storms-Roil-png.png"
+            },
+            "name": "Kalarak, Storms' Roil",
+            "oracle_text": "Flying, haste\nWhenever Kalarak attacks, put a -1/-1 counter on it. Mill two cards. You may play one of them this turn.\nWarring Triad  (You can have three commanders if each has this ability.) ",
+            "power": "4",
+            "toughness": "3",
+            "type_line": "Legendary Creature — Elder Elemental"
+          }
+        ],
+        "layout": "transform",
+        "name": "Ghara, Seas' Resurgence"
       }
     }
   },
@@ -5197,6 +5267,21 @@
       }
     }
   },
+  "kalaghar, nature's fury": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/kgmmTs4m/Kalaghar-Nature-s-Fury-png.png"
+        },
+        "name": "Kalaghar, Nature's Fury",
+        "oracle_text": "Reach, indestructible, haste\nWard—Sacrifice two lands.\nWhenever Kalaghar attacks, mill four cards, then exile up to four cards from your graveyard. Copy any cards exiled this way. You may play the copies without paying their mana costs.",
+        "power": "8",
+        "toughness": "8",
+        "type_line": "Legendary Creature — Elemental Turtle"
+      }
+    }
+  },
   "kaseto, orochi archmage (scales, hypnobrai waymaker)": {
     "default": "NGO",
     "printings": {
@@ -5585,6 +5670,19 @@
         "name": "Lightning Bolt",
         "oracle_text": "Lightning Bolt deals 3 damage to any target.",
         "type_line": "Instant"
+      }
+    }
+  },
+  "lightning greaves": {
+    "default": "SAC",
+    "printings": {
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/r2SrvScm/Lightning-Greaves-png.png"
+        },
+        "name": "Lightning Greaves",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },
@@ -6130,10 +6228,10 @@
     "printings": {
       "ARC": {
         "image_uris": {
-          "large": "https://i.ibb.co/RTnKKZWT/Mel-Medarda-Benefactor-png.png"
+          "large": "https://i.ibb.co/DgsKz6X6/Mel-Medarda-Benefactor-png.png"
         },
         "name": "Mel Medarda, Benefactor",
-        "oracle_text": "If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.\nWhenever another creature or artifact you control dies, target opponent loses 1 life and you gain 1 life.\nPartner—State",
+        "oracle_text": "If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.\nWhenever another artifact or creature you control dies, target opponent loses 1 life and you gain 1 life.\nPartner—State",
         "power": "2",
         "toughness": "5",
         "type_line": "Legendary Creature — Human Noble"
@@ -6633,6 +6731,19 @@
       }
     }
   },
+  "mutagen": {
+    "default": "ARC",
+    "printings": {
+      "ARC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/rG5zpkf8/Mutagen-png.png"
+        },
+        "name": "Mutagen",
+        "oracle_text": "{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.",
+        "type_line": "Token Artifact — Mutagen"
+      }
+    }
+  },
   "myriad landscape": {
     "default": "KPDH",
     "printings": {
@@ -6757,6 +6868,19 @@
         "name": "Nathan Booker",
         "oracle_text": "Creates Treasures",
         "type_line": "Legendary Creature — Human Advisor"
+      }
+    }
+  },
+  "navigation orb": {
+    "default": "SAC",
+    "printings": {
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/TxVpQvgS/Navigation-Orb-png.png"
+        },
+        "name": "Navigation Orb",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },
@@ -7501,6 +7625,19 @@
         "name": "Powerbalance",
         "oracle_text": "Whenever an opponent casts a spell, you may reveal the top card of your library. If you do, you may cast that card without paying its mana cost if the two spells have the same mana value.",
         "type_line": "Enchantment"
+      }
+    }
+  },
+  "powerstone": {
+    "default": "ARC",
+    "printings": {
+      "ARC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/6RcdjJft/Powerstone-png.png"
+        },
+        "name": "Powerstone",
+        "oracle_text": "{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.",
+        "type_line": "Token Artifact — Powerstone"
       }
     }
   },
@@ -9361,7 +9498,7 @@
     }
   },
   "sol ring": {
-    "default": "TLZ",
+    "default": "SAC",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -9386,6 +9523,14 @@
         "name": "Sol Ring",
         "oracle_text": "{T}: Add {C}{C}.",
         "type_line": "Artifact"
+      },
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/HDjs91fQ/Sol-Ring-png.png"
+        },
+        "name": "Sol Ring",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       },
       "TLZ": {
         "image_uris": {
@@ -10081,7 +10226,7 @@
     }
   },
   "swiftfoot boots": {
-    "default": "TLZ",
+    "default": "SAC",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10099,6 +10244,14 @@
         "oracle_text": "Equipped creature has hexproof and haste.  (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.) \nEquip {1}  ({1}: Attach to target creature you control. Equip only as a sorcery.) ",
         "type_line": "Artifact — Equipment"
       },
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/1fB9cnFd/Swiftfoot-Boots-png.png"
+        },
+        "name": "Swiftfoot Boots",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
+      },
       "TLZ": {
         "image_uris": {
           "large": "https://i.ibb.co/ZzDwzn11/Swiftfoot-Boots-png.png"
@@ -10110,7 +10263,7 @@
     }
   },
   "swords to plowshares": {
-    "default": "JJK",
+    "default": "SAC",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10127,6 +10280,14 @@
         "name": "Swords to Plowshares",
         "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
         "type_line": "Instant"
+      },
+      "SAC": {
+        "image_uris": {
+          "large": "https://i.ibb.co/4ZNHy9M1/Swords-to-Plowshares-png.png"
+        },
+        "name": "Swords to Plowshares",
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },
