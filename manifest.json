@@ -820,7 +820,7 @@
       "Doom Blade": "2026-09-02T01:02:02Z",
       "Fallen Shinobi": "2026-09-02T01:02:02Z",
       "Fangpyre Infector": "2026-09-02T01:02:02Z",
-      "Fell": "2026-09-02T01:02:02Z",
+      "Fell": "2026-11-28T18:53:01Z",
       "Flame, Guardian of the Inferno": "2026-09-02T01:02:02Z",
       "Grand Sensei Dereth, the Brown Ninja": "2026-09-02T01:02:02Z",
       "High Priest of Penance": "2026-09-02T01:02:02Z",
@@ -890,6 +890,15 @@
       "Uthros, Titanic Godcore (Adrian, Storm of Salvation)": "2026-10-06T19:21:46Z"
     },
     "SLA": {},
+    "STS": {
+      "Osty, Helping Hand": "2026-11-28T18:52:54Z",
+      "The Defect, Empowered Conduit": "2026-11-28T18:52:54Z",
+      "The Ironclad, Hellbound": "2026-11-28T18:52:54Z",
+      "The Necrobinder, Spireborn Lich": "2026-11-28T18:52:54Z",
+      "The Regent, Heir of Stars": "2026-11-28T18:52:54Z",
+      "The Silent, Sly Assassin": "2026-11-28T18:52:54Z",
+      "The Watcher, Ascetic": "2026-11-28T18:52:54Z"
+    },
     "SUB": {
       "4546b, Leviathan Wake": "2026-09-02T01:02:03Z",
       "Airship Crash": "2026-09-02T01:02:03Z",
@@ -914,31 +923,37 @@
       "Ventgarden": "2026-09-02T01:02:03Z"
     },
     "TLZ": {
+      "Ancient Shrine": "2026-11-28T18:54:21Z",
       "Attack on Vah Ruta": "2026-11-02T22:39:22Z",
-      "Bahamut, Warden of Light (Zelda, Spirit of Light)": "2026-11-02T22:39:22Z",
+      "Bahamut, Warden of Light (Zelda, Spirit of Light)": "2026-11-28T18:54:21Z",
+      "Colgera, Windscourge": "2026-11-28T18:54:21Z",
       "Daruk, Good-Natured Guardian": "2026-11-02T22:39:22Z",
-      "Dion, Bahamut's Dominant (Zelda, History's Guardian)": "2026-11-02T22:39:22Z",
+      "Dion, Bahamut's Dominant (Zelda, History's Guardian)": "2026-11-28T18:54:21Z",
       "Divine Beast Vah Medoh": "2026-11-02T22:39:22Z",
-      "Divine Beast Vah Naboris": "2026-11-02T22:39:22Z",
+      "Divine Beast Vah Naboris": "2026-11-28T18:54:21Z",
       "Divine Beast Vah Rudania": "2026-11-02T22:39:22Z",
       "Divine Beast Vah Ruta": "2026-11-02T22:39:22Z",
+      "Exotic Orchard": "2026-11-28T18:54:21Z",
       "Fang, Roku's Companion (Dinraal, Spirit of Flame)": "2026-11-02T22:39:22Z",
       "Fierce Guardianship": "2026-11-02T22:39:22Z",
       "Hraesvelgr of the First Brood (Naydra, Spirit of Ice)": "2026-11-02T22:39:22Z",
       "Jugan, the Rising Star (Farosh, Spirit of Lightning)": "2026-11-02T22:39:22Z",
+      "Jungle Shrine": "2026-11-28T18:54:21Z",
       "Link, Champion of Hyrule": "2026-11-02T22:39:22Z",
       "Mineru's Construct": "2026-11-02T22:39:22Z",
       "Mineru, Sage of Spirit": "2026-11-02T22:39:22Z",
       "Mipha, Graceful Savior": "2026-11-06T13:34:55Z",
       "Mipha, Steadfast Savior": "2026-11-02T22:39:22Z",
-      "Revali, Prideful Prodigy": "2026-11-02T22:39:22Z",
+      "Revali, Prideful Prodigy": "2026-11-28T18:54:21Z",
       "Revali, Proud Prodigy": "2026-11-06T13:34:55Z",
       "Riju, Sage of Lightning": "2026-11-02T22:39:22Z",
+      "Shrine of the Hero": "2026-11-28T18:54:21Z",
       "Sidon, Sage of Water": "2026-11-02T22:39:22Z",
       "Sol Ring": "2026-11-02T22:39:22Z",
       "Swiftfoot Boots": "2026-11-02T22:39:22Z",
-      "The Master Sword": "2026-11-02T22:39:22Z",
+      "The Master Sword": "2026-11-28T18:54:21Z",
       "Tulin, Sage of Wind": "2026-11-02T22:39:22Z",
+      "Turbulent Wilderness": "2026-11-28T18:54:21Z",
       "Urbosa, Crackling Queen": "2026-11-02T22:39:22Z",
       "Yunobo, Sage of Fire": "2026-11-02T22:39:22Z",
       "Zelda, Sage of Time": "2026-11-02T22:39:22Z"
@@ -985,7 +1000,7 @@
       "updated": "2026-11-02T22:35:58Z"
     },
     "NGO": {
-      "updated": "2026-09-02T01:02:02Z"
+      "updated": "2026-11-28T18:53:01Z"
     },
     "PHM": {
       "updated": "2026-10-08T21:39:48Z"
@@ -993,11 +1008,14 @@
     "SLA": {
       "updated": "2026-06-05T04:24:49Z"
     },
+    "STS": {
+      "updated": "2026-11-28T18:52:54Z"
+    },
     "SUB": {
       "updated": "2026-09-02T01:02:03Z"
     },
     "TLZ": {
-      "updated": "2026-11-06T13:34:55Z"
+      "updated": "2026-11-28T18:54:21Z"
     },
     "Z11": {
       "updated": "2026-11-02T22:40:15Z"

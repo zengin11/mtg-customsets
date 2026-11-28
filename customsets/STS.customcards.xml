@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version="4">
+    <sets>
+        <set> v1.4<releasedate>2026-11-28</releasedate>
+            <name>STS</name>
+            <longname>STS</longname>
+            <settype>Custom</settype>
+            </set>
+        </sets>
+    <cards>
+        <card>
+            <name>The Regent, Heir of Stars</name>
+            <text>Whenever you cast a noncreature spell with mana value 4 or greater, you get {e}{e}{e}.
+{2}, {t}, Pay X {e}: The Regent deals X damage to target player.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{r}{w}</manacost>
+                <cmc>3</cmc>
+                <colors>WR</colors>
+                <coloridentity>WR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Alien Noble</type>
+                <pt>3/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/jkPHgD7y/The-Regent-Heir-of-Stars-png.png" picurl_large="https://i.ibb.co/xqt3J6V1/The-Regent-Heir-of-Stars-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Ironclad, Hellbound</name>
+            <text>Double strike, lifelink, haste
+The Ironclad gets +1/+0 for each card you own in exile.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}{b}{r}</manacost>
+                <cmc>6</cmc>
+                <colors>BR</colors>
+                <coloridentity>BR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Soldier</type>
+                <pt>3/5</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/cp4jQ7p/The-Ironclad-Hellbound-png.png" picurl_large="https://i.ibb.co/Xdcqtvd/The-Ironclad-Hellbound-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Silent, Sly Assassin</name>
+            <text>Skulk, reach, toxic 1
+At the beginning of combat on your turn, draw two cards, then discard three cards.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{b}{g}</manacost>
+                <cmc>3</cmc>
+                <colors>BG</colors>
+                <coloridentity>BG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Rogue</type>
+                <pt>2/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/ccyWB1pL/The-Silent-Sly-Assassin-png.png" picurl_large="https://i.ibb.co/Z6fQjVwm/The-Silent-Sly-Assassin-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Defect, Empowered Conduit</name>
+            <text>If another artifact you control would leave the battlefield, instead exile it, return it to the battlefield, then sacrifice it.
+Whenever another artifact you control enters, The Defect deals 1 damage to each opponent if that artifact was red. Add {c} if that artifact was blue.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{u}{r}</manacost>
+                <cmc>3</cmc>
+                <colors>UR</colors>
+                <coloridentity>UR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Artifact Creature - Construct</type>
+                <pt>2/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/3ysDmGsd/The-Defect-Empowered-Conduit-png.png" picurl_large="https://i.ibb.co/mCBL51BT/The-Defect-Empowered-Conduit-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Necrobinder, Spireborn Lich</name>
+            <text>{1}{b}, {t}: Choose one, where X is the number of cards you've drawn this turn.
+•  Search your library for a Skeleton card with mana value X or less, put it onto the battlefield tapped, then shuffle.
+•  Put X +1/+1 counters on another target Skeleton you control.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{2}{u}{b}</manacost>
+                <cmc>4</cmc>
+                <colors>UB</colors>
+                <coloridentity>UB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Skeleton Wizard</type>
+                <pt>3/3</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/DPMvwpZc/The-Necrobinder-Spireborn-Lich-png.png" picurl_large="https://i.ibb.co/GfM8CTqY/The-Necrobinder-Spireborn-Lich-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Osty, Helping Hand</name>
+            <text>Menace
+{t}, Sacrifice Osty: Up to X target creatures gain indestructible until end of turn, where X is Osty's toughness.
+If Osty would leave the battlefield, put him on the bottom of your library instead of anywhere else.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{b}</manacost>
+                <cmc>1</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Skeleton</type>
+                <pt>1/1</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/PzMpTYL2/Osty-Helping-Hand-png.png" picurl_large="https://i.ibb.co/4g2ysfqb/Osty-Helping-Hand-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Watcher, Ascetic</name>
+            <text>As long as The Watcher is tapped, double all damage that sources would deal.
+{t}: Scry 3.
+Whenever you look at your tenth card while scrying each turn, double all damage that sources you control would deal this turn.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{u}{r}{w}</manacost>
+                <cmc>3</cmc>
+                <colors>WUR</colors>
+                <coloridentity>WUR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Vedalken Monk</type>
+                <pt>2/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/BKL4j7CJ/The-Watcher-Ascetic-png.png" picurl_large="https://i.ibb.co/Fq6sJfD1/The-Watcher-Ascetic-png.png">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        </cards>
+    </cockatrice_carddatabase>

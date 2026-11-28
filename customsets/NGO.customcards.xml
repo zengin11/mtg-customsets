@@ -1,13 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-09-01</releasedate>
+        <set> v1.4<releasedate>2026-11-28</releasedate>
             <name>NGO</name>
             <longname>Ninjago</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
+        <card>
+            <name>Fell</name>
+            <text>Destroy target creature.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{B}</manacost>
+                <cmc>2</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Sorcery</maintype>
+                <type>Sorcery</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/35rJZsxS/Fell-png.png" picurl_large="https://i.ibb.co/RGv5wSXQ/Fell-png.png">NGO</set>
+            <tablerow>3</tablerow>
+            </card>
         <card>
             <name>Venomari Seer</name>
             <text>When this creature enters, surveil 2.
@@ -394,25 +413,6 @@ Menace</text>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/2348B61Y/Mist-Cloaked-Herald-png.png" picurl_large="https://i.ibb.co/2348B61Y/Mist-Cloaked-Herald-png.png">NGO</set>
             <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Fell</name>
-            <text>Destroy target creature.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{B}</manacost>
-                <cmc>2</cmc>
-                <colors>B</colors>
-                <coloridentity>B</coloridentity>
-                <maintype>Sorcery</maintype>
-                <type>Sorcery</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/fVCtjmM0/Fell-png.png" picurl_large="https://i.ibb.co/fVCtjmM0/Fell-png.png">NGO</set>
-            <tablerow>3</tablerow>
             </card>
         <card>
             <name>Triton Shorestalker</name>
