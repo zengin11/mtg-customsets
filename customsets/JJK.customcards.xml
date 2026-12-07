@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-06</releasedate>
+        <set> v1.4<releasedate>2026-12-07</releasedate>
             <name>JJK</name>
             <longname>Jujutsu Kaisen</longname>
             <settype>Custom</settype>
@@ -326,27 +326,6 @@ The creature you chose deals damage equal to its power to each player that chose
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/ynyDNgyT/Test-of-Certainty-png.png" picurl_large="https://i.ibb.co/ynyDNgyT/Test-of-Certainty-png.png">JJK</set>
             <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Aoi Todo, Musclebound Tutor</name>
-            <text>Ninjutsu {r}{g}{g}
-Trample
-Mentor  (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) </text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{3}{r}{g}</manacost>
-                <cmc>5</cmc>
-                <colors>RG</colors>
-                <coloridentity>RG</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Sorcerer</type>
-                <pt>6/5</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/Y4GHX357/Aoi-Todo-Musclebound-Tutor-png.png" picurl_large="https://i.ibb.co/Y4GHX357/Aoi-Todo-Musclebound-Tutor-png.png">JJK</set>
-            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Kasumi Miwa, New-Shadow Novice</name>
@@ -946,27 +925,6 @@ Equip {2}</text>
             <tablerow>2</tablerow>
             </card>
         <card>
-            <name>Bloodthirster</name>
-            <text>Flying, trample
-Whenever this creature deals combat damage to a player, untap it. After this phase, there is an additional combat phase.
-This creature can't attack a player it has already attacked this turn.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{5}{R}</manacost>
-                <cmc>6</cmc>
-                <colors>R</colors>
-                <coloridentity>R</coloridentity>
-                <maintype>Demon</maintype>
-                <type>Creature — Demon</type>
-                <pt>6/6</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/mC6vfGfQ/Bloodthirster-png.png" picurl_large="https://i.ibb.co/mC6vfGfQ/Bloodthirster-png.png">JJK</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
             <name>Warrior</name>
             <text />
             <prop>
@@ -1105,26 +1063,6 @@ If a creature attacking causes a triggered ability of a permanent you control to
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/kVJSkGF2/Preternatural-Efficiency-png.png" picurl_large="https://i.ibb.co/kVJSkGF2/Preternatural-Efficiency-png.png">JJK</set>
             <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Aoi Todo, Master Baiter</name>
-            <text>Haste
-Technique - {2}{2r}{2w}: The next time target creature would deal damage this turn, it instead deals that damage to any target you choose.  (Whenever Todo attacks, you can activate his technique once for free.) </text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{4}{r}{g}</manacost>
-                <cmc>6</cmc>
-                <colors>RG</colors>
-                <coloridentity>WRG</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Sorcerer</type>
-                <pt>6/6</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/sdgkSJck/Aoi-Todo-Master-Baiter-png.png" picurl_large="https://i.ibb.co/sdgkSJck/Aoi-Todo-Master-Baiter-png.png">JJK</set>
-            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Spirit Bird</name>
@@ -3638,6 +3576,47 @@ When this enchantment leaves the battlefield, untap all lands you control.</text
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/Y4RpxDkK/Spirit-Jellyfish-png.png" picurl_large="https://i.ibb.co/Y4RpxDkK/Spirit-Jellyfish-png.png">JJK</set>
             <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Bloodthirster</name>
+            <text>Flying, trample
+Whenever this creature deals combat damage to a player, untap it. After this phase, there is an additional combat phase.
+This creature can't attack a player it has already attacked this turn.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{5}{R}</manacost>
+                <cmc>6</cmc>
+                <colors>R</colors>
+                <coloridentity>R</coloridentity>
+                <maintype>Demon</maintype>
+                <type>Creature — Demon</type>
+                <pt>6/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/cXwvLHcf/Bloodthirster-png.png" picurl_large="https://i.ibb.co/Tq1TLSBj/Bloodthirster-png.png">JJK</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Rally the Ranks Promo</name>
+            <text>As this enchantment enters, choose a creature type.
+Creatures you control of the chosen type get +1/+1.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{W}</manacost>
+                <cmc>2</cmc>
+                <colors>W</colors>
+                <coloridentity>W</coloridentity>
+                <maintype>Enchantment</maintype>
+                <type>Enchantment</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/kVVznq1Q/Rally-the-Ranks-Promo-png.png" picurl_large="https://i.ibb.co/4wwCy4dP/Rally-the-Ranks-Promo-png.png">JJK</set>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>Ryomen Sukuna, History Reborn</name>

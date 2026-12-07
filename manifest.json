@@ -326,7 +326,7 @@
       "Blessing of the Six Eyes": "2026-09-02T01:02:02Z",
       "Blood": "2026-09-02T01:02:02Z",
       "Bloodline Pretender": "2026-09-02T01:02:02Z",
-      "Bloodthirster": "2026-09-02T01:02:02Z",
+      "Bloodthirster": "2026-12-07T23:07:30Z",
       "Calculated Strike": "2026-09-02T01:02:02Z",
       "Cataclysmic Assault": "2026-09-02T01:02:02Z",
       "Chain of a Thousand Miles": "2026-09-02T01:02:02Z",
@@ -429,6 +429,7 @@
       "Raise the Palisade": "2026-09-02T01:02:02Z",
       "Rakdos Charm": "2026-09-02T01:02:02Z",
       "Rally the Ranks": "2026-09-02T01:02:02Z",
+      "Rally the Ranks Promo": "2026-12-07T23:07:30Z",
       "Reggie Star, Con Artist": "2026-09-02T01:02:02Z",
       "Reggie Star, Re-Creator": "2026-09-02T01:02:02Z",
       "Renewed Solidarity": "2026-09-02T01:02:02Z",
@@ -772,7 +773,7 @@
       "Telepathy": "2026-10-01T00:31:35Z",
       "Temple of Deceit": "2026-09-25T02:55:51Z",
       "Temple of Epiphany": "2026-09-27T20:12:26Z",
-      "Temple of Malice": "2026-09-25T02:55:51Z",
+      "Temple of Malice": "2026-12-07T23:07:56Z",
       "Temple of Mystery": "2026-09-25T02:55:51Z",
       "Temple of Plenty": "2026-09-25T02:55:51Z",
       "Temple of the False God": "2026-09-25T02:55:51Z",
@@ -893,13 +894,15 @@
       "Uthros, Titanic Godcore (Adrian, Storm of Salvation)": "2026-10-06T19:21:46Z"
     },
     "SAC": {
-      "Arcane Signet": "2026-11-28T21:44:16Z",
-      "Commander's Sphere": "2026-11-28T21:44:16Z",
-      "Lightning Greaves": "2026-11-28T21:44:16Z",
-      "Navigation Orb": "2026-11-28T21:44:16Z",
-      "Sol Ring": "2026-11-28T21:44:16Z",
-      "Swiftfoot Boots": "2026-11-28T21:44:16Z",
-      "Swords to Plowshares": "2026-11-28T21:44:16Z"
+      "Arcane Signet": "2026-12-07T23:07:53Z",
+      "Command Tower": "2026-12-07T23:07:53Z",
+      "Commander's Sphere": "2026-12-07T23:07:53Z",
+      "Lightning Greaves": "2026-12-07T23:07:53Z",
+      "Navigation Orb": "2026-12-07T23:07:53Z",
+      "Sol Ring": "2026-12-07T23:07:53Z",
+      "Swiftfoot Boots": "2026-12-07T23:07:53Z",
+      "Swords to Plowshares": "2026-12-07T23:07:53Z",
+      "Talon Gates of Madara (Perpendicularity of Thaylenah)": "2026-12-07T23:07:53Z"
     },
     "SLA": {},
     "STS": {
@@ -1010,10 +1013,10 @@
       "updated": "2026-10-16T02:05:36Z"
     },
     "JJK": {
-      "updated": "2026-11-06T13:36:22Z"
+      "updated": "2026-12-07T23:07:30Z"
     },
     "KPDH": {
-      "updated": "2026-11-02T22:35:58Z"
+      "updated": "2026-12-07T23:07:56Z"
     },
     "NGO": {
       "updated": "2026-11-28T18:53:01Z"
@@ -1022,7 +1025,7 @@
       "updated": "2026-10-08T21:39:48Z"
     },
     "SAC": {
-      "updated": "2026-11-28T21:44:16Z"
+      "updated": "2026-12-07T23:07:53Z"
     },
     "SLA": {
       "updated": "2026-06-05T04:24:49Z"
@@ -1041,6 +1044,6 @@
     }
   },
   "site_info": {
-    "updated": "2026-11-28T21:42:01Z"
+    "updated": "2026-11-28T21:43:12Z"
   }
 }
