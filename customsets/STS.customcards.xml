@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-28</releasedate>
+        <set> v1.4<releasedate>2026-12-08</releasedate>
             <name>STS</name>
             <longname>STS</longname>
             <settype>Custom</settype>
@@ -25,7 +25,7 @@
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/jkPHgD7y/The-Regent-Heir-of-Stars-png.png" picurl_large="https://i.ibb.co/xqt3J6V1/The-Regent-Heir-of-Stars-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/RdC68Wt/The-Regent-Heir-of-Stars-png.png" picurl_large="https://i.ibb.co/1j9XcxB/The-Regent-Heir-of-Stars-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -45,7 +45,7 @@ The Ironclad gets +1/+0 for each card you own in exile.</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/cp4jQ7p/The-Ironclad-Hellbound-png.png" picurl_large="https://i.ibb.co/Xdcqtvd/The-Ironclad-Hellbound-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/JRghmCXR/The-Ironclad-Hellbound-png.png" picurl_large="https://i.ibb.co/BVF1cw8V/The-Ironclad-Hellbound-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -65,7 +65,7 @@ At the beginning of combat on your turn, draw two cards, then discard three card
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/ccyWB1pL/The-Silent-Sly-Assassin-png.png" picurl_large="https://i.ibb.co/Z6fQjVwm/The-Silent-Sly-Assassin-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/zqkzkcf/The-Silent-Sly-Assassin-png.png" picurl_large="https://i.ibb.co/CRrfrd0/The-Silent-Sly-Assassin-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -85,7 +85,7 @@ Whenever another artifact you control enters, The Defect deals 1 damage to each 
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/3ysDmGsd/The-Defect-Empowered-Conduit-png.png" picurl_large="https://i.ibb.co/mCBL51BT/The-Defect-Empowered-Conduit-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/wrM68prT/The-Defect-Empowered-Conduit-png.png" picurl_large="https://i.ibb.co/Csh04Vsq/The-Defect-Empowered-Conduit-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -106,7 +106,7 @@ Whenever another artifact you control enters, The Defect deals 1 damage to each 
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/DPMvwpZc/The-Necrobinder-Spireborn-Lich-png.png" picurl_large="https://i.ibb.co/GfM8CTqY/The-Necrobinder-Spireborn-Lich-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/H9Wz3Lx/The-Necrobinder-Spireborn-Lich-png.png" picurl_large="https://i.ibb.co/BYXZFHr/The-Necrobinder-Spireborn-Lich-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -132,14 +132,14 @@ If Osty would leave the battlefield, put him on the bottom of your library inste
             </card>
         <card>
             <name>The Watcher, Ascetic</name>
-            <text>As long as The Watcher is tapped, double all damage that sources would deal.
-{t}: Scry 3.
-Whenever you look at your tenth card while scrying each turn, double all damage that sources you control would deal this turn.</text>
+            <text>Double all damage that would be dealt to and by tapped permanents.
+Whenever you scry for the third time each turn, creatures you control gain your choice of first strike or vigilance until end of turn.
+{1}, {t} or {3}, {untap}: Scry 2.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
-                <manacost>{u}{r}{w}</manacost>
-                <cmc>3</cmc>
+                <manacost>{1}{u}{r}{w}</manacost>
+                <cmc>4</cmc>
                 <colors>WUR</colors>
                 <coloridentity>WUR</coloridentity>
                 <maintype>Creature</maintype>
@@ -148,7 +148,7 @@ Whenever you look at your tenth card while scrying each turn, double all damage 
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/BKL4j7CJ/The-Watcher-Ascetic-png.png" picurl_large="https://i.ibb.co/Fq6sJfD1/The-Watcher-Ascetic-png.png">STS</set>
+            <set rarity="NA" picurl="https://i.ibb.co/PGf5gVyR/The-Watcher-Ascetic-png.png" picurl_large="https://i.ibb.co/3mL0cPbw/The-Watcher-Ascetic-png.png">STS</set>
             <tablerow>2</tablerow>
             </card>
         </cards>

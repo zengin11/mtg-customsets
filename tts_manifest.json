@@ -10574,7 +10574,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/3ysDmGsd/The-Defect-Empowered-Conduit-png.png"
+          "large": "https://i.ibb.co/wrM68prT/The-Defect-Empowered-Conduit-png.png"
         },
         "name": "The Defect, Empowered Conduit",
         "oracle_text": "If another artifact you control would leave the battlefield, instead exile it, return it to the battlefield, then sacrifice it.\nWhenever another artifact you control enters, The Defect deals 1 damage to each opponent if that artifact was red. Add {c} if that artifact was blue.",
@@ -10719,7 +10719,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/cp4jQ7p/The-Ironclad-Hellbound-png.png"
+          "large": "https://i.ibb.co/JRghmCXR/The-Ironclad-Hellbound-png.png"
         },
         "name": "The Ironclad, Hellbound",
         "oracle_text": "Double strike, lifelink, haste\nThe Ironclad gets +1/+0 for each card you own in exile.",
@@ -10760,7 +10760,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/DPMvwpZc/The-Necrobinder-Spireborn-Lich-png.png"
+          "large": "https://i.ibb.co/H9Wz3Lx/The-Necrobinder-Spireborn-Lich-png.png"
         },
         "name": "The Necrobinder, Spireborn Lich",
         "oracle_text": "{1}{b}, {t}: Choose one, where X is the number of cards you've drawn this turn.\n•  Search your library for a Skeleton card with mana value X or less, put it onto the battlefield tapped, then shuffle.\n•  Put X +1/+1 counters on another target Skeleton you control.",
@@ -10863,7 +10863,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/jkPHgD7y/The-Regent-Heir-of-Stars-png.png"
+          "large": "https://i.ibb.co/RdC68Wt/The-Regent-Heir-of-Stars-png.png"
         },
         "name": "The Regent, Heir of Stars",
         "oracle_text": "Whenever you cast a noncreature spell with mana value 4 or greater, you get {e}{e}{e}.\n{2}, {t}, Pay X {e}: The Regent deals X damage to target player.",
@@ -10934,7 +10934,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/ccyWB1pL/The-Silent-Sly-Assassin-png.png"
+          "large": "https://i.ibb.co/zqkzkcf/The-Silent-Sly-Assassin-png.png"
         },
         "name": "The Silent, Sly Assassin",
         "oracle_text": "Skulk, reach, toxic 1\nAt the beginning of combat on your turn, draw two cards, then discard three cards.",
@@ -11047,10 +11047,10 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/BKL4j7CJ/The-Watcher-Ascetic-png.png"
+          "large": "https://i.ibb.co/PGf5gVyR/The-Watcher-Ascetic-png.png"
         },
         "name": "The Watcher, Ascetic",
-        "oracle_text": "As long as The Watcher is tapped, double all damage that sources would deal.\n{t}: Scry 3.\nWhenever you look at your tenth card while scrying each turn, double all damage that sources you control would deal this turn.",
+        "oracle_text": "Double all damage that would be dealt to and by tapped permanents.\nWhenever you scry for the third time each turn, creatures you control gain your choice of first strike or vigilance until end of turn.\n{1}, {t} or {3}, {untap}: Scry 2.",
         "power": "2",
         "toughness": "6",
         "type_line": "Legendary Creature — Vedalken Monk"
