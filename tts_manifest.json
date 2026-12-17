@@ -431,8 +431,8 @@
           "large": "https://i.ibb.co/9zKYSc9/Ancient-Shrine-png.png"
         },
         "name": "Ancient Shrine",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "",
+        "type_line": ""
       }
     }
   },
@@ -511,9 +511,6 @@
     "default": "JJK",
     "printings": {
       "JJK": {
-        "image_uris": {
-          "large": "https://i.ibb.co/sdgkSJck/Aoi-Todo-Master-Baiter-png.png"
-        },
         "name": "Aoi Todo, Master Baiter",
         "oracle_text": "Haste\nTechnique - {2}{2r}{2w}: The next time target creature would deal damage this turn, it instead deals that damage to any target you choose.  (Whenever Todo attacks, you can activate his technique once for free.) ",
         "power": "6",
@@ -526,9 +523,6 @@
     "default": "JJK",
     "printings": {
       "JJK": {
-        "image_uris": {
-          "large": "https://i.ibb.co/Y4GHX357/Aoi-Todo-Musclebound-Tutor-png.png"
-        },
         "name": "Aoi Todo, Musclebound Tutor",
         "oracle_text": "Ninjutsu {r}{g}{g}\nTrample\nMentor  (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) ",
         "power": "6",
@@ -551,7 +545,7 @@
     }
   },
   "arcane signet": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -1018,7 +1012,7 @@
     }
   },
   "blasphemous act": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -1513,7 +1507,7 @@
     }
   },
   "chaos warp": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -1858,8 +1852,10 @@
           "large": "https://i.ibb.co/fzCZBYWz/Colgera-Windscourge-png.png"
         },
         "name": "Colgera, Windscourge",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "Colgera can't block or be blocked by creatures without flying.\n Hearts of Ice -  If Colgera would be dealt damage, instead tap it, remove it from combat, and put a -1/-1 counter on it.\n Tornadoes -   Whenever Colgera attacks, if its power is 0 or less, exile target creature until Colgera leaves the battlefield.",
+        "power": "3",
+        "toughness": "6",
+        "type_line": "Legendary Creature — Leviathan Insect"
       }
     }
   },
@@ -2484,7 +2480,7 @@
     }
   },
   "deflecting swat": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -2635,7 +2631,7 @@
     }
   },
   "disaster radius": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -3160,8 +3156,8 @@
           "large": "https://i.ibb.co/5XVZYj3w/Exotic-Orchard-png.png"
         },
         "name": "Exotic Orchard",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+        "type_line": "Land"
       }
     }
   },
@@ -3351,7 +3347,7 @@
     }
   },
   "fierce guardianship": {
-    "default": "KPDH",
+    "default": "TLZ",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -3441,7 +3437,7 @@
     }
   },
   "flawless maneuver": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -3514,7 +3510,7 @@
     }
   },
   "forest": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -4608,7 +4604,7 @@
           "large": "https://i.ibb.co/Qz07hLm/HUNTR-X-Roar-of-the-Crowd-png.png"
         },
         "name": "HUNTR/X, Roar of the Crowd",
-        "oracle_text": "First strike, vigilance, reach\nResonate - Create a 1/1 green and white Citizen creature token.  (Do so whenever an effect has you reveal one or more cards.) \nHUNTR/X gets +1/+0 for each Citizen you control.",
+        "oracle_text": "Resonate - Create a 1/1 green and white Citizen creature token.  (Do so whenever an effect has you reveal one or more cards.) \nHUNTR/X gets +1/+1 for each Citizen you control.",
         "power": "3",
         "toughness": "3",
         "type_line": "Legendary Creature — Human Warrior Performer"
@@ -4999,7 +4995,7 @@
     }
   },
   "island": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -5211,8 +5207,8 @@
           "large": "https://i.ibb.co/sdJvcws9/Jungle-Shrine-png.png"
         },
         "name": "Jungle Shrine",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "This land enters tapped.\n{T}: Add {R}, {G}, or {W}.",
+        "type_line": "Land"
       }
     }
   },
@@ -5705,7 +5701,7 @@
         "oracle_text": "Link can pair as though he were unpaired, and can remain paired with any number of creatures.\nEach creature paired with Link gets +1/+1, and Link gets +1/+1 for each creature paired with him.\nPartner - Spirit and blood",
         "power": "2",
         "toughness": "2",
-        "type_line": "Legendary Creature — Elf Warrior"
+        "type_line": "Legendary Creature — Elf Warrior Knight"
       }
     }
   },
@@ -6654,7 +6650,7 @@
     }
   },
   "mountain": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -7378,7 +7374,7 @@
     }
   },
   "path to exile": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -7525,7 +7521,7 @@
     }
   },
   "plains": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -8387,7 +8383,7 @@
           "large": "https://i.ibb.co/p6PwdxT2/Revali-Prideful-Prodigy-png.png"
         },
         "name": "Revali, Prideful Prodigy",
-        "oracle_text": "Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) \nRevali and creatures paired with him have flying and \"Whenever this creature attacks, tap target creature defending player controls.\"",
+        "oracle_text": "Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) \nRevali and creatures paired with him have flying and \"Whenever this creature becomes blocked, you may untap it and remove it from combat.\"",
         "power": "3",
         "toughness": "1",
         "type_line": "Legendary Creature — Bird Archer"
@@ -9188,8 +9184,8 @@
           "large": "https://i.ibb.co/6kY9Hgj/Shrine-of-the-Hero-png.png"
         },
         "name": "Shrine of the Hero",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "{t}: Add one mana of any color.\nWhenever a commander you control attacks, venture into the dungeon.  (If you're in a dungeon, advance to the next room. Otherwise, enter the first room of a dungeon you choose.) ",
+        "type_line": "Enchantment Artifact — Shrine"
       }
     }
   },
@@ -9519,7 +9515,7 @@
     }
   },
   "sol ring": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10200,7 +10196,7 @@
     }
   },
   "swamp": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10247,7 +10243,7 @@
     }
   },
   "swiftfoot boots": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10284,7 +10280,7 @@
     }
   },
   "swords to plowshares": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10750,7 +10746,7 @@
           "large": "https://i.ibb.co/wNzNHjfP/The-Master-Sword-png.png"
         },
         "name": "The Master Sword",
-        "oracle_text": "Equipped creature gets +2/+1.\nAs long as equipped creature is paired, it has double strike and protection from black.\nEquip {3}",
+        "oracle_text": "Equipped creature gets +1/+1.\nAs long as equipped creature is paired, it has double strike and protection from black.\nEquip {3}",
         "type_line": "Legendary Artifact — Equipment"
       }
     }
@@ -11469,7 +11465,7 @@
     }
   },
   "truth and power": {
-    "default": "KPDH",
+    "default": "JJK",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -11538,8 +11534,8 @@
           "large": "https://i.ibb.co/twjC5ymn/Turbulent-Wilderness-png.png"
         },
         "name": "Turbulent Wilderness",
-        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
-        "type_line": "Unknown"
+        "oracle_text": "({T}: Add {G} or {U}.) \nThis land enters tapped unless your opponents control eight or more lands.",
+        "type_line": "Land — Forest Island"
       }
     }
   },

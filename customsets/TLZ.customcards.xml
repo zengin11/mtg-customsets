@@ -1,211 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-28</releasedate>
+        <set> v1.4<releasedate>2026-12-17</releasedate>
             <name>TLZ</name>
             <longname>TLZ</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Divine Beast Vah Naboris</name>
-            <text>When Naboris enters, permanents you control gain shroud until end of turn. Prevent all damage that would be dealt to them this turn.
-Station  (Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery. It's an artifact creature at 12+.) 
-[5+]: {t}: Add {g}{g}.
-[12+]: Trample</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{g}</manacost>
-                <cmc>2</cmc>
-                <colors>G</colors>
-                <coloridentity>G</coloridentity>
-                <maintype>Artifact</maintype>
-                <type>Legendary Artifact</type>
-                <pt>8/8</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/XZrm7VWY/Divine-Beast-Vah-Naboris-png.png" picurl_large="https://i.ibb.co/svdLKtgW/Divine-Beast-Vah-Naboris-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Ancient Shrine</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/9zKYSc9/Ancient-Shrine-png.png" picurl_large="https://i.ibb.co/RZrHdYp/Ancient-Shrine-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Revali, Prideful Prodigy</name>
-            <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
-Revali and creatures paired with him have flying and "Whenever this creature attacks, tap target creature defending player controls."</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{w}{u}</manacost>
-                <cmc>3</cmc>
-                <colors>WU</colors>
-                <coloridentity>WU</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Bird Archer</type>
-                <pt>3/1</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/p6PwdxT2/Revali-Prideful-Prodigy-png.png" picurl_large="https://i.ibb.co/JWdtHKTn/Revali-Prideful-Prodigy-png.png">TLZ</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>The Master Sword</name>
-            <text>Equipped creature gets +2/+1.
-As long as equipped creature is paired, it has double strike and protection from black.
-Equip {3}</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{w}</manacost>
-                <cmc>1</cmc>
-                <colors>W</colors>
-                <coloridentity>W</coloridentity>
-                <maintype>Artifact</maintype>
-                <type>Legendary Artifact - Equipment</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/wNzNHjfP/The-Master-Sword-png.png" picurl_large="https://i.ibb.co/kgSgnvtw/The-Master-Sword-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Exotic Orchard</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/5XVZYj3w/Exotic-Orchard-png.png" picurl_large="https://i.ibb.co/cKdqb89V/Exotic-Orchard-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Link, Champion of Hyrule</name>
-            <text>Link can pair as though he were unpaired, and can remain paired with any number of creatures.
-Each creature paired with Link gets +1/+1, and Link gets +1/+1 for each creature paired with him.
-Partner - Spirit and blood</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{g}{w}</manacost>
-                <cmc>2</cmc>
-                <colors>WG</colors>
-                <coloridentity>WG</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elf Warrior</type>
-                <pt>2/2</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/Q3WmP9J6/Link-Champion-of-Hyrule-png.png" picurl_large="https://i.ibb.co/pBHXf213/Link-Champion-of-Hyrule-png.png">TLZ</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Jungle Shrine</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/sdJvcws9/Jungle-Shrine-png.png" picurl_large="https://i.ibb.co/LXhzBt9d/Jungle-Shrine-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Shrine of the Hero</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/6kY9Hgj/Shrine-of-the-Hero-png.png" picurl_large="https://i.ibb.co/vS1y3Z0/Shrine-of-the-Hero-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Turbulent Wilderness</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/twjC5ymn/Turbulent-Wilderness-png.png" picurl_large="https://i.ibb.co/1Yy2xHvB/Turbulent-Wilderness-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Colgera, Windscourge</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/fzCZBYWz/Colgera-Windscourge-png.png" picurl_large="https://i.ibb.co/HfrR1Dyf/Colgera-Windscourge-png.png">TLZ</set>
-            <tablerow>1</tablerow>
-            </card>
         <card>
             <name>Sidon, Sage of Water</name>
             <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
@@ -328,6 +130,28 @@ When Naydra enters and whenever you cast a noncreature spell, target creature ge
             <tablerow>1</tablerow>
             </card>
         <card>
+            <name>Divine Beast Vah Naboris</name>
+            <text>When Naboris enters, permanents you control gain shroud until end of turn. Prevent all damage that would be dealt to them this turn.
+Station  (Tap another creature you control: Put charge counters equal to its power on this permanent. Station only as a sorcery. It's an artifact creature at 12+.) 
+[5+]: {t}: Add {g}{g}.
+[12+]: Trample</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{g}</manacost>
+                <cmc>2</cmc>
+                <colors>G</colors>
+                <coloridentity>G</coloridentity>
+                <maintype>Artifact</maintype>
+                <type>Legendary Artifact</type>
+                <pt>8/8</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/XZrm7VWY/Divine-Beast-Vah-Naboris-png.png" picurl_large="https://i.ibb.co/svdLKtgW/Divine-Beast-Vah-Naboris-png.png">TLZ</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Fang, Roku's Companion (Dinraal, Spirit of Flame)</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
             <prop>
@@ -367,6 +191,25 @@ Mipha and creatures paired with her have vigilance and "{1}{g}, {t}: Regenerate 
             <tablerow>2</tablerow>
             </card>
         <card>
+            <name>Ancient Shrine</name>
+            <text />
+            <prop>
+                <layout>flip</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Creature</maintype>
+                <type>Creature</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/9zKYSc9/Ancient-Shrine-png.png" picurl_large="https://i.ibb.co/RZrHdYp/Ancient-Shrine-png.png">TLZ</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
             <name>Riju, Sage of Lightning</name>
             <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
 As long as Riju is paired with another creature, both creatures get +3/+0 and have reach and first strike.</text>
@@ -384,6 +227,26 @@ As long as Riju is paired with another creature, both creatures get +3/+0 and ha
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/9mPfqvNd/Riju-Sage-of-Lightning-png.png" picurl_large="https://i.ibb.co/WNCdc36R/Riju-Sage-of-Lightning-png.png">TLZ</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Revali, Prideful Prodigy</name>
+            <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
+Revali and creatures paired with him have flying and "Whenever this creature becomes blocked, you may untap it and remove it from combat."</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{w}{u}</manacost>
+                <cmc>3</cmc>
+                <colors>WU</colors>
+                <coloridentity>WU</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Bird Archer</type>
+                <pt>3/1</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/p6PwdxT2/Revali-Prideful-Prodigy-png.png" picurl_large="https://i.ibb.co/JWdtHKTn/Revali-Prideful-Prodigy-png.png">TLZ</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -507,6 +370,46 @@ Daruk and creatures paired with him have trample and "{2}{w}: This creature gain
             <tablerow>2</tablerow>
             </card>
         <card>
+            <name>The Master Sword</name>
+            <text>Equipped creature gets +1/+1.
+As long as equipped creature is paired, it has double strike and protection from black.
+Equip {3}</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{w}</manacost>
+                <cmc>2</cmc>
+                <colors>W</colors>
+                <coloridentity>W</coloridentity>
+                <maintype>Artifact</maintype>
+                <type>Legendary Artifact - Equipment</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/wNzNHjfP/The-Master-Sword-png.png" picurl_large="https://i.ibb.co/kgSgnvtw/The-Master-Sword-png.png">TLZ</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Exotic Orchard</name>
+            <text>{T}: Add one mana of any color that a land an opponent controls could produce.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Land</maintype>
+                <type>Land</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/5XVZYj3w/Exotic-Orchard-png.png" picurl_large="https://i.ibb.co/cKdqb89V/Exotic-Orchard-png.png">TLZ</set>
+            <tablerow>0</tablerow>
+            </card>
+        <card>
             <name>Yunobo, Sage of Fire</name>
             <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
 As long as Yunobo is paired with another creature, both creatures get +1/+0 and have trample.</text>
@@ -525,6 +428,87 @@ As long as Yunobo is paired with another creature, both creatures get +1/+0 and 
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/xtQZf4L8/Yunobo-Sage-of-Fire-png.png" picurl_large="https://i.ibb.co/4nxkYQtg/Yunobo-Sage-of-Fire-png.png">TLZ</set>
             <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Link, Champion of Hyrule</name>
+            <text>Link can pair as though he were unpaired, and can remain paired with any number of creatures.
+Each creature paired with Link gets +1/+1, and Link gets +1/+1 for each creature paired with him.
+Partner - Spirit and blood</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{g}{w}</manacost>
+                <cmc>2</cmc>
+                <colors>WG</colors>
+                <coloridentity>WG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elf Warrior Knight</type>
+                <pt>2/2</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/Q3WmP9J6/Link-Champion-of-Hyrule-png.png" picurl_large="https://i.ibb.co/pBHXf213/Link-Champion-of-Hyrule-png.png">TLZ</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Jungle Shrine</name>
+            <text>This land enters tapped.
+{T}: Add {R}, {G}, or {W}.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity>WRG</coloridentity>
+                <maintype>Land</maintype>
+                <type>Land</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/sdJvcws9/Jungle-Shrine-png.png" picurl_large="https://i.ibb.co/LXhzBt9d/Jungle-Shrine-png.png">TLZ</set>
+            <tablerow>0</tablerow>
+            </card>
+        <card>
+            <name>Shrine of the Hero</name>
+            <text>{t}: Add one mana of any color.
+Whenever a commander you control attacks, venture into the dungeon.  (If you're in a dungeon, advance to the next room. Otherwise, enter the first room of a dungeon you choose.) </text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{g}{u}</manacost>
+                <cmc>3</cmc>
+                <colors>UG</colors>
+                <coloridentity>UG</coloridentity>
+                <maintype>Artifact</maintype>
+                <type>Enchantment Artifact - Shrine</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/6kY9Hgj/Shrine-of-the-Hero-png.png" picurl_large="https://i.ibb.co/vS1y3Z0/Shrine-of-the-Hero-png.png">TLZ</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Turbulent Wilderness</name>
+            <text>({T}: Add {G} or {U}.) 
+This land enters tapped unless your opponents control eight or more lands.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity>UG</coloridentity>
+                <maintype>Island</maintype>
+                <type>Land — Forest Island</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/twjC5ymn/Turbulent-Wilderness-png.png" picurl_large="https://i.ibb.co/1Yy2xHvB/Turbulent-Wilderness-png.png">TLZ</set>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>Sol Ring</name>
@@ -609,6 +593,27 @@ Station  (Tap another creature you control: Put charge counters equal to its pow
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/rKm2BzH8/Divine-Beast-Vah-Ruta-png.png" picurl_large="https://i.ibb.co/V0tYFzTn/Divine-Beast-Vah-Ruta-png.png">TLZ</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Colgera, Windscourge</name>
+            <text>Colgera can't block or be blocked by creatures without flying.
+ Hearts of Ice -  If Colgera would be dealt damage, instead tap it, remove it from combat, and put a -1/-1 counter on it.
+ Tornadoes -   Whenever Colgera attacks, if its power is 0 or less, exile target creature until Colgera leaves the battlefield.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{3}{wb}</manacost>
+                <cmc>4</cmc>
+                <colors>WB</colors>
+                <coloridentity>WB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Leviathan Insect</type>
+                <pt>3/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/fzCZBYWz/Colgera-Windscourge-png.png" picurl_large="https://i.ibb.co/HfrR1Dyf/Colgera-Windscourge-png.png">TLZ</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Bahamut, Warden of Light (Zelda, Spirit of Light)</name>

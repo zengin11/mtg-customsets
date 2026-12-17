@@ -1,79 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-28</releasedate>
+        <set> v1.4<releasedate>2026-12-17</releasedate>
             <name>Z11</name>
             <longname>Zengin11 Misc Customs</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Eost, Depths' Arbiter</name>
-            <text>Your opponents can play this card from the command zone. Put it into the command zone if it would leave the battlefield.
-Assist
-Defender, flying, ward {3}
-Cards can't leave graveyards.
-Warring Triad</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{4}</manacost>
-                <cmc>4</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elder Angel</type>
-                <pt>0/7</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/kgmFnDV8/Eost-Depths-Arbiter-png.png" picurl_large="https://i.ibb.co/8DYV3xn5/Eost-Depths-Arbiter-png.png">Z11</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Ghara, Seas' Resurgence</name>
-            <text>Ward—Each player mills three cards.
-{2}, {t}: Exile Ghara from the battlefield and a card named Kalarak, Storm's Roil from your graveyard. Meld them into Kalaghar, Nature's Fury.
-Warring Triad  (You can have three commanders if each has this ability.) </text>
-            <prop>
-                <layout>transform</layout>
-                <side>front</side>
-                <manacost>{2}{g}{u}</manacost>
-                <cmc>4</cmc>
-                <colors>UG</colors>
-                <coloridentity>UG</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elder Turtle</type>
-                <pt>5/7</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/QFGKLbvx/Ghara-Seas-Resurgence-png.png" picurl_large="https://i.ibb.co/7JF1PYt0/Ghara-Seas-Resurgence-png.png">Z11</set>
-            <tablerow>2</tablerow>
-            <related attach="transform">Kalarak, Storms' Roil</related>
-            </card>
-        <card>
-            <name>Kalaghar, Nature's Fury</name>
-            <text>Reach, indestructible, haste
-Ward—Sacrifice two lands.
-Whenever Kalaghar attacks, mill four cards, then exile up to four cards from your graveyard. Copy any cards exiled this way. You may play the copies without paying their mana costs.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elemental Turtle</type>
-                <pt>8/8</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/kgmmTs4m/Kalaghar-Nature-s-Fury-png.png" picurl_large="https://i.ibb.co/SXffg4tf/Kalaghar-Nature-s-Fury-png.png">Z11</set>
-            <tablerow>2</tablerow>
-            </card>
         <card>
             <name>Hexdrink</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
@@ -130,6 +64,29 @@ Whenever Kalaghar attacks, mill four cards, then exile up to four cards from you
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/0Vh9kkc3/Everyone-s-Gone-Home-png.png" picurl_large="https://i.ibb.co/0Vh9kkc3/Everyone-s-Gone-Home-png.png">Z11</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Eost, Depths' Arbiter</name>
+            <text>Your opponents can play this card from the command zone. Put it into the command zone if it would leave the battlefield.
+Assist
+Defender, flying, ward {3}
+Cards can't leave graveyards.
+Warring Triad</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}</manacost>
+                <cmc>4</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Angel</type>
+                <pt>0/7</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/kgmFnDV8/Eost-Depths-Arbiter-png.png" picurl_large="https://i.ibb.co/8DYV3xn5/Eost-Depths-Arbiter-png.png">Z11</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Murderous Rage</name>
@@ -360,6 +317,28 @@ Whenever Kalaghar attacks, mill four cards, then exile up to four cards from you
             <tablerow>1</tablerow>
             </card>
         <card>
+            <name>Ghara, Seas' Resurgence</name>
+            <text>Ward—Each player mills three cards.
+{2}, {t}: Exile Ghara from the battlefield and a card named Kalarak, Storm's Roil from your graveyard. Meld them into Kalaghar, Nature's Fury.
+Warring Triad  (You can have three commanders if each has this ability.) </text>
+            <prop>
+                <layout>transform</layout>
+                <side>front</side>
+                <manacost>{2}{g}{u}</manacost>
+                <cmc>4</cmc>
+                <colors>UG</colors>
+                <coloridentity>UG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elder Turtle</type>
+                <pt>5/7</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/QFGKLbvx/Ghara-Seas-Resurgence-png.png" picurl_large="https://i.ibb.co/7JF1PYt0/Ghara-Seas-Resurgence-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            <related attach="transform">Kalarak, Storms' Roil</related>
+            </card>
+        <card>
             <name>Impassioned Forum</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
             <prop>
@@ -491,6 +470,27 @@ Whenever Kalaghar attacks, mill four cards, then exile up to four cards from you
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/gLdBGk7g/Traitorous-Sliver-png.png" picurl_large="https://i.ibb.co/gLdBGk7g/Traitorous-Sliver-png.png">Z11</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Kalaghar, Nature's Fury</name>
+            <text>Reach, indestructible, haste
+Ward—Sacrifice two lands.
+Whenever Kalaghar attacks, mill four cards, then exile up to four cards from your graveyard. Copy any cards exiled this way. You may play the copies without paying their mana costs.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elemental Turtle</type>
+                <pt>8/8</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/kgmmTs4m/Kalaghar-Nature-s-Fury-png.png" picurl_large="https://i.ibb.co/SXffg4tf/Kalaghar-Nature-s-Fury-png.png">Z11</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Generous Fleshgrafter</name>

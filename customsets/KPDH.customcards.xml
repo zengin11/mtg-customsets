@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-07</releasedate>
+        <set> v1.4<releasedate>2026-12-17</releasedate>
             <name>KPDH</name>
             <longname>Kpop Demon Hunters</longname>
             <settype>Custom</settype>
@@ -4284,9 +4284,8 @@ Miracle {u}  (You may reveal this card as you draw it if it's the first card you
             </card>
         <card>
             <name>HUNTR/X, Roar of the Crowd</name>
-            <text>First strike, vigilance, reach
-Resonate - Create a 1/1 green and white Citizen creature token.  (Do so whenever an effect has you reveal one or more cards.) 
-HUNTR/X gets +1/+0 for each Citizen you control.</text>
+            <text>Resonate - Create a 1/1 green and white Citizen creature token.  (Do so whenever an effect has you reveal one or more cards.) 
+HUNTR/X gets +1/+1 for each Citizen you control.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
