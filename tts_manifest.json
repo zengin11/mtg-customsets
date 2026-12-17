@@ -545,7 +545,7 @@
     }
   },
   "arcane signet": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -1012,7 +1012,7 @@
     }
   },
   "blasphemous act": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -1507,7 +1507,7 @@
     }
   },
   "chaos warp": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -2480,7 +2480,7 @@
     }
   },
   "deflecting swat": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -2631,7 +2631,7 @@
     }
   },
   "disaster radius": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -3347,7 +3347,7 @@
     }
   },
   "fierce guardianship": {
-    "default": "TLZ",
+    "default": "KPDH",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -3437,7 +3437,7 @@
     }
   },
   "flawless maneuver": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -3510,7 +3510,7 @@
     }
   },
   "forest": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -4995,7 +4995,7 @@
     }
   },
   "island": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -6650,7 +6650,7 @@
     }
   },
   "mountain": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -7374,7 +7374,7 @@
     }
   },
   "path to exile": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -7521,7 +7521,7 @@
     }
   },
   "plains": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -9515,7 +9515,7 @@
     }
   },
   "sol ring": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10196,7 +10196,7 @@
     }
   },
   "swamp": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10243,7 +10243,7 @@
     }
   },
   "swiftfoot boots": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10280,7 +10280,7 @@
     }
   },
   "swords to plowshares": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -11465,7 +11465,7 @@
     }
   },
   "truth and power": {
-    "default": "JJK",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
