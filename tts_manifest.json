@@ -714,7 +714,7 @@
     }
   },
   "arcane signet": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -2546,7 +2546,7 @@
     }
   },
   "command tower": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "ARC": {
         "image_uris": {
@@ -2622,7 +2622,7 @@
     }
   },
   "commander's sphere": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -4488,7 +4488,7 @@
     }
   },
   "fierce guardianship": {
-    "default": "TLZ",
+    "default": "KPDH",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -6119,21 +6119,6 @@
         "power": "3",
         "toughness": "3",
         "type_line": "Legendary Creature — Demon Warrior Performer"
-      }
-    }
-  },
-  "huntr/x, ft. the fans": {
-    "default": "KPDH",
-    "printings": {
-      "KPDH": {
-        "image_uris": {
-          "large": "https://i.ibb.co/qYpPVKn8/HUNTR-X-Ft-the-Fans-png.png"
-        },
-        "name": "HUNTR/X, Ft. the Fans",
-        "oracle_text": "First strike, vigilance, reach\nResonate - Create a 1/1 green and white Citizen creature token.  (Do so whenever an effect has you reveal one or more cards.) \nHUNTR/X gets +1/+0 for each Citizen you control.",
-        "power": "3",
-        "toughness": "3",
-        "type_line": "Legendary Creature — Human Warrior Performer"
       }
     }
   },
@@ -13160,7 +13145,7 @@
     }
   },
   "sol ring": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -14257,7 +14242,7 @@
     }
   },
   "swiftfoot boots": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -14302,7 +14287,7 @@
     }
   },
   "swords to plowshares": {
-    "default": "SLA",
+    "default": "KPDH",
     "printings": {
       "JJK": {
         "image_uris": {
