@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-07</releasedate>
+        <set> v1.4<releasedate>2026-12-29</releasedate>
             <name>SAC</name>
             <longname>Stormlight Archive Commander</longname>
             <settype>Custom</settype>
@@ -106,6 +106,44 @@ Equip {1}</text>
             <tablerow>1</tablerow>
             </card>
         <card>
+            <name>Talon Gates of Madara (Perpendicularity of Thaylenah)</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/tVpZZ3h/Talon-Gates-of-Madara-Perpendicularity-of-Thaylenah-png.png" picurl_large="https://i.ibb.co/Qyv88Xc/Talon-Gates-of-Madara-Perpendicularity-of-Thaylenah-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Command Tower</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/b0KSCvr/Command-Tower-png.png" picurl_large="https://i.ibb.co/qSrtcgR/Command-Tower-png.png">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Sol Ring</name>
             <text>{T}: Add {c}{C}.</text>
             <prop>
@@ -145,7 +183,7 @@ Sacrifice this artifact: Draw a card.</text>
             <tablerow>1</tablerow>
             </card>
         <card>
-            <name>Talon Gates of Madara (Perpendicularity of Thaylenah)</name>
+            <name>Evolving Wilds</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
             <prop>
                 <layout>normal</layout>
@@ -160,26 +198,7 @@ Sacrifice this artifact: Draw a card.</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/tVpZZ3h/Talon-Gates-of-Madara-Perpendicularity-of-Thaylenah-png.png" picurl_large="https://i.ibb.co/Qyv88Xc/Talon-Gates-of-Madara-Perpendicularity-of-Thaylenah-png.png">SAC</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Command Tower</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/b0KSCvr/Command-Tower-png.png" picurl_large="https://i.ibb.co/qSrtcgR/Command-Tower-png.png">SAC</set>
+            <set rarity="NA" picurl="https://i.ibb.co/hRnW1xt5/Evolving-Wilds-png.png" picurl_large="https://i.ibb.co/8DR54nS3/Evolving-Wilds-png.png">SAC</set>
             <tablerow>1</tablerow>
             </card>
         </cards>

@@ -3181,25 +3181,6 @@ Disaster Radius deals X damage to each creature your opponents control, where X 
             <tablerow>3</tablerow>
             </card>
         <card>
-            <name>Shoko leiri, Medic</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/sv8jXVHN/Shoko-leiri-Medic-png.png" picurl_large="https://i.ibb.co/sv8jXVHN/Shoko-leiri-Medic-png.png">JJK</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
             <name>Simple Domain</name>
             <text>(As this enters, put all other worlds into their owners' graveyards.) 
 Flash
