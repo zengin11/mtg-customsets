@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-17</releasedate>
+        <set> v1.4<releasedate>2026-12-28</releasedate>
             <name>Z11</name>
             <longname>Zengin11 Misc Customs</longname>
             <settype>Custom</settype>
@@ -531,6 +531,121 @@ As long as this spell is on the stack, any player may pay {2} to transfem it.  (
             <set rarity="NA" picurl="https://i.ibb.co/Kcwv34pg/Life-Changing-Climb-png.png" picurl_large="https://i.ibb.co/WNtJY84X/Life-Changing-Climb-png.png">Z11</set>
             <tablerow>1</tablerow>
             <related attach="transform">Push for the Pinnacle</related>
+            </card>
+        <card>
+            <name>Scylla, Hungering Jaws</name>
+            <text>At the beginning of each player's upkeep, that player must sacrifice six creatures or lose the game.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}{u}{b}</manacost>
+                <cmc>6</cmc>
+                <colors>UB</colors>
+                <coloridentity>UB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Kraken</type>
+                <pt>6/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/ycbHrHcv/Scylla-Hungering-Jaws-png.png" picurl_large="https://i.ibb.co/Hfk5j5fw/Scylla-Hungering-Jaws-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Bare-knuckle Brawl</name>
+            <text>Choose target creature you control and target creature you don't. Each deals damage equal to its base power to the other. If one takes damage in this way greater than the its base toughness, destroy it.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{g}</manacost>
+                <cmc>1</cmc>
+                <colors>G</colors>
+                <coloridentity>G</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/4R1rykNW/Bare-knuckle-Brawl-png.png" picurl_large="https://i.ibb.co/whcmHt6y/Bare-knuckle-Brawl-png.png">Z11</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Grisly Interrogation</name>
+            <text>Choose X target creatures. For each, its controller faces a villainous choice - Destroy it, or you draw two cards.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{X}{u}{b}</manacost>
+                <cmc>3</cmc>
+                <colors>UB</colors>
+                <coloridentity>UB</coloridentity>
+                <maintype>Sorcery</maintype>
+                <type>Sorcery</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/TDKbX6tc/Grisly-Interrogation-png.png" picurl_large="https://i.ibb.co/GfstwyR7/Grisly-Interrogation-png.png">Z11</set>
+            <tablerow>3</tablerow>
+            </card>
+        <card>
+            <name>Replace</name>
+            <text>Create a token that's a copy of target creature. Then destroy that creature.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{3}{u}{b}</manacost>
+                <cmc>5</cmc>
+                <colors>UB</colors>
+                <coloridentity>UB</coloridentity>
+                <maintype>Sorcery</maintype>
+                <type>Sorcery</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/zV5LMVyd/Replace-png.png" picurl_large="https://i.ibb.co/MkhjvkYd/Replace-png.png">Z11</set>
+            <tablerow>3</tablerow>
+            </card>
+        <card>
+            <name>Charybdis, Voracious Maelstrom</name>
+            <text>Defender
+At the beginning of each upkeep, Charybdis fights three target creatures.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}{g}{u}</manacost>
+                <cmc>6</cmc>
+                <colors>UG</colors>
+                <coloridentity>UG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Kraken</type>
+                <pt>6/12</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/7Jxnr04f/Charybdis-Voracious-Maelstrom-png.png" picurl_large="https://i.ibb.co/QF7PYxdg/Charybdis-Voracious-Maelstrom-png.png">Z11</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Memento Mori</name>
+            <text>Destroy target creature with base toughness 3 or less.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{B}</manacost>
+                <cmc>1</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Sorcery</maintype>
+                <type>Sorcery</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/4w42Q8yy/Memento-Mori-png.png" picurl_large="https://i.ibb.co/twYzdqff/Memento-Mori-png.png">Z11</set>
+            <tablerow>3</tablerow>
             </card>
         <card>
             <name>Push for the Pinnacle</name>

@@ -815,6 +815,19 @@
       }
     }
   },
+  "bare-knuckle brawl": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/4R1rykNW/Bare-knuckle-Brawl-png.png"
+        },
+        "name": "Bare-knuckle Brawl",
+        "oracle_text": "Choose target creature you control and target creature you don't. Each deals damage equal to its base power to the other. If one takes damage in this way greater than the its base toughness, destroy it.",
+        "type_line": "Instant"
+      }
+    }
+  },
   "basilisk collar": {
     "default": "KPDH",
     "printings": {
@@ -1451,7 +1464,7 @@
           "large": "https://i.ibb.co/hJv2mN8M/Celine-Trainer-of-Hunters-Alt-png.png"
         },
         "name": "Celine, Trainer of Hunters Alt",
-        "oracle_text": "Double strike\nArcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) \nOther Warriors you control get +1/+1.",
+        "oracle_text": "Double strike\nArcane spells and Performer spells you cast cost {r} less to cast.\nOther Warriors you control get +1/+1.",
         "power": "1",
         "toughness": "2",
         "type_line": "Legendary Creature — Human Warrior"
@@ -1575,6 +1588,21 @@
         ],
         "layout": "transform",
         "name": "Charge of the Heavy Brigade"
+      }
+    }
+  },
+  "charybdis, voracious maelstrom": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/7Jxnr04f/Charybdis-Voracious-Maelstrom-png.png"
+        },
+        "name": "Charybdis, Voracious Maelstrom",
+        "oracle_text": "Defender\nAt the beginning of each upkeep, Charybdis fights three target creatures.",
+        "power": "6",
+        "toughness": "12",
+        "type_line": "Legendary Creature — Kraken"
       }
     }
   },
@@ -3389,7 +3417,7 @@
     }
   },
   "fierce guardianship": {
-    "default": "KPDH",
+    "default": "TLZ",
     "printings": {
       "KPDH": {
         "image_uris": {
@@ -3996,6 +4024,19 @@
         "power": "3",
         "toughness": "3",
         "type_line": "Artifact — Vehicle"
+      }
+    }
+  },
+  "grisly interrogation": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/TDKbX6tc/Grisly-Interrogation-png.png"
+        },
+        "name": "Grisly Interrogation",
+        "oracle_text": "Choose X target creatures. For each, its controller faces a villainous choice - Destroy it, or you draw two cards.",
+        "type_line": "Sorcery"
       }
     }
   },
@@ -6299,6 +6340,19 @@
       }
     }
   },
+  "memento mori": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/4w42Q8yy/Memento-Mori-png.png"
+        },
+        "name": "Memento Mori",
+        "oracle_text": "Destroy target creature with base toughness 3 or less.",
+        "type_line": "Sorcery"
+      }
+    }
+  },
   "memories returning": {
     "default": "KPDH",
     "printings": {
@@ -8311,6 +8365,19 @@
       }
     }
   },
+  "replace": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/zV5LMVyd/Replace-png.png"
+        },
+        "name": "Replace",
+        "oracle_text": "Create a token that's a copy of target creature. Then destroy that creature.",
+        "type_line": "Sorcery"
+      }
+    }
+  },
   "rescind authorization": {
     "default": "Z11",
     "printings": {
@@ -9015,6 +9082,21 @@
       }
     }
   },
+  "scylla, hungering jaws": {
+    "default": "Z11",
+    "printings": {
+      "Z11": {
+        "image_uris": {
+          "large": "https://i.ibb.co/ycbHrHcv/Scylla-Hungering-Jaws-png.png"
+        },
+        "name": "Scylla, Hungering Jaws",
+        "oracle_text": "At the beginning of each player's upkeep, that player must sacrifice six creatures or lose the game.",
+        "power": "6",
+        "toughness": "6",
+        "type_line": "Legendary Creature — Kraken"
+      }
+    }
+  },
   "seal away": {
     "default": "JJK",
     "printings": {
@@ -9600,7 +9682,7 @@
     }
   },
   "sol ring": {
-    "default": "KPDH",
+    "default": "TLZ",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -10328,7 +10410,7 @@
     }
   },
   "swiftfoot boots": {
-    "default": "KPDH",
+    "default": "TLZ",
     "printings": {
       "JJK": {
         "image_uris": {
@@ -12470,10 +12552,8 @@
           "large": "https://i.ibb.co/ym7sKkbM/Zoey-HUNTR-X-Maknae-Promo-png.png"
         },
         "name": "Zoey, HUNTR_X Maknae Promo",
-        "oracle_text": "Resonate - Untap Zoey.  (Do so whenever an effect has you reveal one or more cards) \n{t}: Add one mana of any color. This mana can't be spent to cast a creature spell.\nPartner—HUNTR/X",
-        "power": "1",
-        "toughness": "3",
-        "type_line": "Legendary Creature — Human Warrior Performer"
+        "oracle_text": "Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.",
+        "type_line": "Unknown"
       }
     }
   },

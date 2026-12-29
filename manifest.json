@@ -528,7 +528,7 @@
       "Captivating Glance": "2026-10-09T03:44:01Z",
       "Cast for Rehearsal": "2026-09-25T02:55:51Z",
       "Celine, Trainer of Hunters": "2026-12-29T02:57:25Z",
-      "Celine, Trainer of Hunters Alt": "2026-09-25T02:55:51Z",
+      "Celine, Trainer of Hunters Alt": "2026-12-29T04:47:07Z",
       "Celine, Veteran Hunter": "2026-09-25T02:55:51Z",
       "Celine, Veteran Reaper": "2026-09-25T02:55:51Z",
       "Celine, trainer of hunters": "2026-09-24T03:35:11Z",
@@ -813,7 +813,7 @@
       "Zoey, Crowd Pleaser": "2026-10-01T04:23:36Z",
       "Zoey, Crowd Pleaser Promo": "2026-10-01T18:08:07Z",
       "Zoey, HUNTR/X Maknae": "2026-09-24T01:48:01Z",
-      "Zoey, HUNTR_X Maknae Promo": "2026-09-25T02:55:51Z",
+      "Zoey, HUNTR_X Maknae Promo": "2026-12-29T04:47:07Z",
       "Zoey, Infernal Thrall": "2026-09-25T02:55:51Z",
       "Zoey, Lyrical Genius": "2026-11-02T22:35:58Z",
       "Zoey, Rap Genius": "2026-09-24T01:48:01Z"
@@ -979,7 +979,9 @@
     },
     "Z11": {
       "A Real Brawl": "2026-09-02T01:02:03Z",
+      "Bare-knuckle Brawl": "2026-12-29T04:48:11Z",
       "Calculus of War": "2026-09-02T01:02:03Z",
+      "Charybdis, Voracious Maelstrom": "2026-12-29T04:48:11Z",
       "Chroma, Radiant Prismatist": "2026-09-02T01:02:03Z",
       "Court of Law": "2026-09-02T01:02:03Z",
       "Eost, Depths' Arbiter": "2026-11-28T21:44:45Z",
@@ -987,6 +989,7 @@
       "Failure to Thrive": "2026-11-02T22:40:15Z",
       "Generous Fleshgrafter": "2026-09-02T01:02:03Z",
       "Ghara, Seas' Resurgence": "2026-11-28T21:44:45Z",
+      "Grisly Interrogation": "2026-12-29T04:48:11Z",
       "Grounded Lightning": "2026-09-02T01:02:03Z",
       "Hexdrink": "2026-11-02T22:40:15Z",
       "Impassioned Forum": "2026-09-02T01:02:03Z",
@@ -997,10 +1000,13 @@
       "Kalarak, Storms' Roil": "2026-11-28T21:44:45Z",
       "Kyodai, The Veil Sundered": "2026-09-02T01:02:03Z",
       "Life-Changing Climb": "2026-11-02T22:40:15Z",
+      "Memento Mori": "2026-12-29T04:48:11Z",
       "Murderous Rage": "2026-09-02T01:02:03Z",
       "Plagarize": "2026-09-02T01:02:03Z",
       "Push for the Pinnacle": "2026-11-02T22:40:15Z",
+      "Replace": "2026-12-29T04:48:11Z",
       "Rescind Authorization": "2026-11-02T22:40:15Z",
+      "Scylla, Hungering Jaws": "2026-12-29T04:48:11Z",
       "Shock, ft. Gambling": "2026-09-02T01:02:03Z",
       "Soul of Slumbering Chimes": "2026-09-02T01:02:03Z",
       "Spark of Denial": "2026-11-02T22:40:15Z",
@@ -1020,7 +1026,7 @@
       "updated": "2026-12-29T02:56:51Z"
     },
     "KPDH": {
-      "updated": "2026-12-29T02:57:25Z"
+      "updated": "2026-12-29T04:47:07Z"
     },
     "NGO": {
       "updated": "2026-11-28T18:53:01Z"
@@ -1044,7 +1050,7 @@
       "updated": "2026-12-17T05:52:03Z"
     },
     "Z11": {
-      "updated": "2026-11-28T21:44:45Z"
+      "updated": "2026-12-29T04:48:11Z"
     }
   },
   "site_info": {

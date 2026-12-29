@@ -1,13 +1,34 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-17</releasedate>
+        <set> v1.4<releasedate>2026-12-28</releasedate>
             <name>TLZ</name>
             <longname>TLZ</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
+        <card>
+            <name>Link, Champion of Hyrule</name>
+            <text>Link can pair as though he were unpaired, and can remain paired with any number of creatures.
+Each creature paired with Link gets +1/+1, and Link gets +1/+1 for each creature paired with him.
+Partner - Spirit and blood</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{g}{w}</manacost>
+                <cmc>2</cmc>
+                <colors>WG</colors>
+                <coloridentity>WG</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elf Warrior Knight</type>
+                <pt>2/2</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/Q3WmP9J6/Link-Champion-of-Hyrule-png.png" picurl_large="https://i.ibb.co/pBHXf213/Link-Champion-of-Hyrule-png.png">TLZ</set>
+            <tablerow>2</tablerow>
+            </card>
         <card>
             <name>Sidon, Sage of Water</name>
             <text>Soulbond  (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.) 
@@ -427,27 +448,6 @@ As long as Yunobo is paired with another creature, both creatures get +1/+0 and 
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/xtQZf4L8/Yunobo-Sage-of-Fire-png.png" picurl_large="https://i.ibb.co/4nxkYQtg/Yunobo-Sage-of-Fire-png.png">TLZ</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Link, Champion of Hyrule</name>
-            <text>Link can pair as though he were unpaired, and can remain paired with any number of creatures.
-Each creature paired with Link gets +1/+1, and Link gets +1/+1 for each creature paired with him.
-Partner - Spirit and blood</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{g}{w}</manacost>
-                <cmc>2</cmc>
-                <colors>WG</colors>
-                <coloridentity>WG</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elf Warrior Knight</type>
-                <pt>2/2</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/Q3WmP9J6/Link-Champion-of-Hyrule-png.png" picurl_large="https://i.ibb.co/pBHXf213/Link-Champion-of-Hyrule-png.png">TLZ</set>
             <tablerow>2</tablerow>
             </card>
         <card>

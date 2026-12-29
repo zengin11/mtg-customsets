@@ -1166,7 +1166,7 @@ Whenever you cast an instant or sorcery spell, draw a card, then discard a card.
         <card>
             <name>Celine, Trainer of Hunters Alt</name>
             <text>Double strike
-Arcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) 
+Arcane spells and Performer spells you cast cost {r} less to cast.
 Other Warriors you control get +1/+1.</text>
             <prop>
                 <layout>normal</layout>
@@ -1245,24 +1245,22 @@ Other Warriors you control get +1/+1.</text>
             </card>
         <card>
             <name>Zoey, HUNTR_X Maknae Promo</name>
-            <text>Resonate - Untap Zoey.  (Do so whenever an effect has you reveal one or more cards) 
-{t}: Add one mana of any color. This mana can't be spent to cast a creature spell.
-Partner—HUNTR/X</text>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
-                <manacost>{u}{r}</manacost>
-                <cmc>2</cmc>
-                <colors>UR</colors>
-                <coloridentity>UR</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Warrior Performer</type>
-                <pt>1/3</pt>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/ym7sKkbM/Zoey-HUNTR-X-Maknae-Promo-png.png" picurl_large="https://i.ibb.co/ym7sKkbM/Zoey-HUNTR-X-Maknae-Promo-png.png">KPDH</set>
-            <tablerow>2</tablerow>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>Abundance</name>
@@ -1685,6 +1683,27 @@ Splice onto Arcane {1}{U}  (As you cast an Arcane spell, you may reveal this car
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/cc3jVW8Q/Lifted-by-Clouds-png.png" picurl_large="https://i.ibb.co/xSLNdng6/Lifted-by-Clouds-png.png">KPDH</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Celine, Trainer of Hunters</name>
+            <text>Double strike
+Arcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) 
+Other Warriors you control get +1/+1.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{w}{w}{u}</manacost>
+                <cmc>3</cmc>
+                <colors>WU</colors>
+                <coloridentity>WUR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Warrior</type>
+                <pt>1/2</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/KcLxfZPW/Celine-Trainer-of-Hunters-png.png" picurl_large="https://i.ibb.co/ZRYzFsjx/Celine-Trainer-of-Hunters-png.png">KPDH</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Glowcap Lantern</name>
@@ -3706,6 +3725,25 @@ When this creature enters, reveal the top five cards of your library. An opponen
             <tablerow>0</tablerow>
             </card>
         <card>
+            <name>Mystic Visionaries Alt</name>
+            <text>{U}, {T}: Each player reveals the top card of their library. You may put the revealed cards into their owners' graveyards. If you don't, each player draws a card.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{U}</manacost>
+                <cmc>1</cmc>
+                <colors>U</colors>
+                <coloridentity>U</coloridentity>
+                <maintype>Druid</maintype>
+                <type>Creature — Human Demon Druid</type>
+                <pt>{fontcolorwhite}1/1</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/d0JdGM5T/Mystic-Visionaries-Alt-png.png" picurl_large="https://i.ibb.co/C5skh8Hc/Mystic-Visionaries-Alt-png.png">KPDH</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Path of Ancestry</name>
             <text>This land enters tapped.
 {T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1.</text>
@@ -3744,6 +3782,25 @@ Splice onto instant or sorcery {2}{r}  (As you cast an instant or sorcery spell,
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/mF6Bxzm1/Dive-in-the-Fire-png.png" picurl_large="https://i.ibb.co/mF6Bxzm1/Dive-in-the-Fire-png.png">KPDH</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Counterspell</name>
+            <text>Counter target spell.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{U}{U}</manacost>
+                <cmc>2</cmc>
+                <colors>U</colors>
+                <coloridentity>U</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/3yG4qNsk/Counterspell-png.png" picurl_large="https://i.ibb.co/rGTFS6tv/Counterspell-png.png">KPDH</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -4584,6 +4641,25 @@ Whenever Jinu attacks, each opponent reveals their hand. You choose a nonland ca
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/4ZJcgjvS/Jinu-Living-in-your-Mind-png.png" picurl_large="https://i.ibb.co/4ZJcgjvS/Jinu-Living-in-your-Mind-png.png">KPDH</set>
             <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Doom Blade</name>
+            <text>Destroy target nonblack creature.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{B}</manacost>
+                <cmc>2</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/cKvhSvQV/Doom-Blade-png.png" picurl_large="https://i.ibb.co/rKt2RtHN/Doom-Blade-png.png">KPDH</set>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>Mystic Monastery</name>
@@ -5956,84 +6032,6 @@ Whenever you cast a spell, choose up to one —
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/0y5ckwxf/Hullbreaker-Horror-png.png" picurl_large="https://i.ibb.co/0y5ckwxf/Hullbreaker-Horror-png.png">KPDH</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Celine, Trainer of Hunters</name>
-            <text>Double strike
-Arcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) 
-Other Warriors you control get +1/+1.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{w}{w}{u}</manacost>
-                <cmc>3</cmc>
-                <colors>WU</colors>
-                <coloridentity>WUR</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Warrior</type>
-                <pt>1/2</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/KcLxfZPW/Celine-Trainer-of-Hunters-png.png" picurl_large="https://i.ibb.co/ZRYzFsjx/Celine-Trainer-of-Hunters-png.png">KPDH</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Mystic Visionaries Alt</name>
-            <text>{U}, {T}: Each player reveals the top card of their library. You may put the revealed cards into their owners' graveyards. If you don't, each player draws a card.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{U}</manacost>
-                <cmc>1</cmc>
-                <colors>U</colors>
-                <coloridentity>U</coloridentity>
-                <maintype>Druid</maintype>
-                <type>Creature — Human Demon Druid</type>
-                <pt>{fontcolorwhite}1/1</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/d0JdGM5T/Mystic-Visionaries-Alt-png.png" picurl_large="https://i.ibb.co/C5skh8Hc/Mystic-Visionaries-Alt-png.png">KPDH</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Counterspell</name>
-            <text>Counter target spell.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{U}{U}</manacost>
-                <cmc>2</cmc>
-                <colors>U</colors>
-                <coloridentity>U</coloridentity>
-                <maintype>Instant</maintype>
-                <type>Instant</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/3yG4qNsk/Counterspell-png.png" picurl_large="https://i.ibb.co/rGTFS6tv/Counterspell-png.png">KPDH</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Doom Blade</name>
-            <text>Destroy target nonblack creature.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{B}</manacost>
-                <cmc>2</cmc>
-                <colors>B</colors>
-                <coloridentity>B</coloridentity>
-                <maintype>Instant</maintype>
-                <type>Instant</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/cKvhSvQV/Doom-Blade-png.png" picurl_large="https://i.ibb.co/rKt2RtHN/Doom-Blade-png.png">KPDH</set>
             <tablerow>1</tablerow>
             </card>
         <card>
