@@ -314,8 +314,8 @@
       "Aggravated Assault": "2026-09-02T01:02:02Z",
       "Akari Nitta, Assistant Manager": "2026-09-02T01:02:02Z",
       "All-Out Assault": "2026-09-02T01:02:02Z",
-      "Aoi Todo, Master Baiter": "2026-12-17T05:52:56Z",
-      "Aoi Todo, Musclebound Tutor": "2026-12-17T05:52:56Z",
+      "Aoi Todo, Master Baiter": "2026-12-29T02:56:51Z",
+      "Aoi Todo, Musclebound Tutor": "2026-12-29T02:56:51Z",
       "Arcane Signet": "2026-09-02T01:02:02Z",
       "Austere Command": "2026-09-02T01:02:02Z",
       "Bestie Beatdown": "2026-09-02T01:02:02Z",
@@ -362,6 +362,7 @@
       "Hanami's Intervention": "2026-09-02T01:02:02Z",
       "Hanami, Nature's Wrath": "2026-09-02T01:02:02Z",
       "Hanami, Nature's Wrath Alt": "2026-09-02T01:02:02Z",
+      "Hanami, Nature's Wrath Showcase": "2026-12-29T02:56:51Z",
       "Haruta, Miraculously Saved": "2026-11-06T13:36:22Z",
       "Higuruma, Unwilling Judge": "2026-09-02T01:02:02Z",
       "Horizon of the Captivating Skandha": "2026-09-02T01:02:02Z",
@@ -414,6 +415,7 @@
       "Nobara, Straw-Doll Slayer": "2026-09-02T01:02:02Z",
       "Nobara, Unswayed": "2026-11-06T13:36:22Z",
       "Noritoshi Kamo, Clan Leader": "2026-09-02T01:02:02Z",
+      "Obscuring Haze": "2026-12-29T02:56:51Z",
       "Overkill": "2026-11-06T13:36:22Z",
       "Panda": "2026-09-02T01:02:02Z",
       "Patchwork Banner": "2026-09-02T01:02:02Z",
@@ -525,7 +527,7 @@
       "Canopy Vista": "2026-09-25T02:55:51Z",
       "Captivating Glance": "2026-10-09T03:44:01Z",
       "Cast for Rehearsal": "2026-09-25T02:55:51Z",
-      "Celine, Trainer of Hunters": "2026-09-02T01:02:00Z",
+      "Celine, Trainer of Hunters": "2026-12-29T02:57:25Z",
       "Celine, Trainer of Hunters Alt": "2026-09-25T02:55:51Z",
       "Celine, Veteran Hunter": "2026-09-25T02:55:51Z",
       "Celine, Veteran Reaper": "2026-09-25T02:55:51Z",
@@ -551,7 +553,7 @@
       "Consuming Aberration": "2026-10-01T00:31:35Z",
       "Cooking Campsite": "2026-09-25T02:55:51Z",
       "Counterbalance": "2026-09-25T02:55:51Z",
-      "Counterspell": "2026-09-25T02:27:30Z",
+      "Counterspell": "2026-12-29T02:57:25Z",
       "Counterspell Alt \uc8fc\ubb38 \ubb34\ud6a8\ud654": "2026-09-25T02:55:51Z",
       "Crosis, the Purger (Gwi-ma, Condemning Kaiju)": "2026-09-02T01:02:00Z",
       "Cruel Ultimatum": "2026-09-24T03:35:11Z",
@@ -570,6 +572,7 @@
       "Distant Melody": "2026-09-25T02:55:51Z",
       "Dive in the Fire": "2026-10-09T03:44:01Z",
       "Djinn of Wishes": "2026-09-24T03:35:11Z",
+      "Doom Blade": "2026-12-29T02:57:25Z",
       "Dragon's Eye Savants": "2026-09-25T02:55:51Z",
       "Eavesdropping Overview": "2026-09-25T02:55:51Z",
       "Echoing Banishment": "2026-09-25T02:55:51Z",
@@ -675,6 +678,7 @@
       "Mystery, Silencer of Secrets": "2026-09-24T03:35:11Z",
       "Mystic Monastery": "2026-09-25T02:55:51Z",
       "Mystic Visionaries": "2026-09-25T02:55:51Z",
+      "Mystic Visionaries Alt": "2026-12-29T02:57:25Z",
       "Namsan, Heart of the Honmoon": "2026-09-25T02:55:51Z",
       "Night's Whisper": "2026-09-25T02:55:51Z",
       "Observed Alleyway": "2026-09-25T02:55:51Z",
@@ -912,7 +916,7 @@
       "The Necrobinder, Spireborn Lich": "2026-12-08T05:41:41Z",
       "The Regent, Heir of Stars": "2026-12-08T05:41:41Z",
       "The Silent, Sly Assassin": "2026-12-08T05:41:41Z",
-      "The Watcher, Ascetic": "2026-12-08T05:41:41Z"
+      "The Watcher, Ascetic": "2026-12-29T02:56:59Z"
     },
     "SUB": {
       "4546b, Leviathan Wake": "2026-09-02T01:02:03Z",
@@ -1013,10 +1017,10 @@
       "updated": "2026-10-16T02:05:36Z"
     },
     "JJK": {
-      "updated": "2026-12-17T05:52:56Z"
+      "updated": "2026-12-29T02:56:51Z"
     },
     "KPDH": {
-      "updated": "2026-12-17T05:52:02Z"
+      "updated": "2026-12-29T02:57:25Z"
     },
     "NGO": {
       "updated": "2026-11-28T18:53:01Z"
@@ -1031,7 +1035,7 @@
       "updated": "2026-06-05T04:24:49Z"
     },
     "STS": {
-      "updated": "2026-12-08T05:41:41Z"
+      "updated": "2026-12-29T02:56:59Z"
     },
     "SUB": {
       "updated": "2026-09-02T01:02:03Z"

@@ -1,13 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-17</releasedate>
+        <set> v1.4<releasedate>2026-12-28</releasedate>
             <name>JJK</name>
             <longname>Jujutsu Kaisen</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
+        <card>
+            <name>Obscuring Haze</name>
+            <text>If you control a commander, you may cast this spell without paying its mana cost.
+Prevent all damage that would be dealt this turn by creatures your opponents control.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{g}</manacost>
+                <cmc>2</cmc>
+                <colors>G</colors>
+                <coloridentity>G</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/DHzPnsRx/Obscuring-Haze-png.png" picurl_large="https://i.ibb.co/zTQWwj4y/Obscuring-Haze-png.png">JJK</set>
+            <tablerow>1</tablerow>
+            </card>
         <card>
             <name>Multani, Maro-Sorcerer (Hanami, Maro-Sorcerer)</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
@@ -345,7 +365,7 @@ Mentor  (Whenever this creature attacks, put a +1/+1 counter on target attacking
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg">JJK</set>
+            <set rarity="NA" picurl="https://i.ibb.co/5XxpTBFG/Aoi-Todo-Musclebound-Tutor-png.png" picurl_large="https://i.ibb.co/SD7YNRr5/Aoi-Todo-Musclebound-Tutor-png.png">JJK</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -606,6 +626,26 @@ At the beginning of your end step, for each token you control of the chosen type
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/YFw1Vdyk/Renewed-Solidarity-png.png" picurl_large="https://i.ibb.co/YFw1Vdyk/Renewed-Solidarity-png.png">JJK</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Hanami, Nature's Wrath Showcase</name>
+            <text>Lands and Elementals you control have vigilance, trample, and reach.
+Technique - {2}{g}{g}: Earthbend 3.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{4}{g}{g}</manacost>
+                <cmc>6</cmc>
+                <colors>G</colors>
+                <coloridentity>G</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Elemental Spirit</type>
+                <pt>6/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/sp6p3Dm4/Hanami-Nature-s-Wrath-Showcase-png.png" picurl_large="https://i.ibb.co/zW7WfLng/Hanami-Nature-s-Wrath-Showcase-png.png">JJK</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Naoya Zen'in, Unstoppable</name>
@@ -1123,7 +1163,7 @@ Technique - {2}{2r}{2w}: The next time target creature would deal damage this tu
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg">JJK</set>
+            <set rarity="NA" picurl="https://i.ibb.co/jkQdN4Z5/Aoi-Todo-Master-Baiter-png.png" picurl_large="https://i.ibb.co/N2JXvYn3/Aoi-Todo-Master-Baiter-png.png">JJK</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -1284,25 +1324,6 @@ Creatures you control have haste.</text>
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/Hp39c1WW/Truth-and-Power-png.png" picurl_large="https://i.ibb.co/Hp39c1WW/Truth-and-Power-png.png">JJK</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Mahoraga, Eight-Handled Sword</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/S4xSbdJh/Mahoraga-Eight-Handled-Sword-png.png" picurl_large="https://i.ibb.co/S4xSbdJh/Mahoraga-Eight-Handled-Sword-png.png">JJK</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -2324,26 +2345,6 @@ If a triggered ability of another creature you control of the chosen type trigge
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/d0FbLvpy/Aggravated-Assault-png.png" picurl_large="https://i.ibb.co/d0FbLvpy/Aggravated-Assault-png.png">JJK</set>
             <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Hanami, Nature's Wrath Alt</name>
-            <text>Lands and Elementals you control have vigilance, trample, and reach.
-Technique - {2}{g}{g}: Earthbend 3.  (Whenever Hanami attacks, you can activate her technique once for free) </text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{4}{g}{g}</manacost>
-                <cmc>6</cmc>
-                <colors>G</colors>
-                <coloridentity>G</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Elemental Spirit</type>
-                <pt>6/6</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/hxzGRKyy/Hanami-Nature-s-Wrath-Alt-png.png" picurl_large="https://i.ibb.co/hxzGRKyy/Hanami-Nature-s-Wrath-Alt-png.png">JJK</set>
-            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Maki, Jujutsu Tech's Outlier</name>

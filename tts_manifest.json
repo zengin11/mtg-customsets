@@ -511,6 +511,9 @@
     "default": "JJK",
     "printings": {
       "JJK": {
+        "image_uris": {
+          "large": "https://i.ibb.co/jkQdN4Z5/Aoi-Todo-Master-Baiter-png.png"
+        },
         "name": "Aoi Todo, Master Baiter",
         "oracle_text": "Haste\nTechnique - {2}{2r}{2w}: The next time target creature would deal damage this turn, it instead deals that damage to any target you choose.  (Whenever Todo attacks, you can activate his technique once for free.) ",
         "power": "6",
@@ -523,6 +526,9 @@
     "default": "JJK",
     "printings": {
       "JJK": {
+        "image_uris": {
+          "large": "https://i.ibb.co/5XxpTBFG/Aoi-Todo-Musclebound-Tutor-png.png"
+        },
         "name": "Aoi Todo, Musclebound Tutor",
         "oracle_text": "Ninjutsu {r}{g}{g}\nTrample\nMentor  (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.) ",
         "power": "6",
@@ -1422,6 +1428,21 @@
       }
     }
   },
+  "celine, trainer of hunters": {
+    "default": "KPDH",
+    "printings": {
+      "KPDH": {
+        "image_uris": {
+          "large": "https://i.ibb.co/KcLxfZPW/Celine-Trainer-of-Hunters-png.png"
+        },
+        "name": "Celine, Trainer of Hunters",
+        "oracle_text": "Double strike\nArcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) \nOther Warriors you control get +1/+1.",
+        "power": "1",
+        "toughness": "2",
+        "type_line": "Legendary Creature — Human Warrior"
+      }
+    }
+  },
   "celine, trainer of hunters alt": {
     "default": "KPDH",
     "printings": {
@@ -2132,6 +2153,19 @@
       }
     }
   },
+  "counterspell": {
+    "default": "KPDH",
+    "printings": {
+      "KPDH": {
+        "image_uris": {
+          "large": "https://i.ibb.co/3yG4qNsk/Counterspell-png.png"
+        },
+        "name": "Counterspell",
+        "oracle_text": "Counter target spell.",
+        "type_line": "Instant"
+      }
+    }
+  },
   "counterspell alt 주문 무효화": {
     "default": "KPDH",
     "printings": {
@@ -2779,8 +2813,16 @@
     }
   },
   "doom blade": {
-    "default": "NGO",
+    "default": "KPDH",
     "printings": {
+      "KPDH": {
+        "image_uris": {
+          "large": "https://i.ibb.co/cKvhSvQV/Doom-Blade-png.png"
+        },
+        "name": "Doom Blade",
+        "oracle_text": "Destroy target nonblack creature.",
+        "type_line": "Instant"
+      },
       "NGO": {
         "image_uris": {
           "large": "https://i.ibb.co/nsbJqk86/Doom-Blade-png.png"
@@ -4237,6 +4279,21 @@
         },
         "name": "Hanami, Nature's Wrath Alt",
         "oracle_text": "Lands and Elementals you control have vigilance, trample, and reach.\nTechnique - {2}{g}{g}: Earthbend 3.  (Whenever Hanami attacks, you can activate her technique once for free) ",
+        "power": "6",
+        "toughness": "6",
+        "type_line": "Legendary Creature — Elemental Spirit"
+      }
+    }
+  },
+  "hanami, nature's wrath showcase": {
+    "default": "JJK",
+    "printings": {
+      "JJK": {
+        "image_uris": {
+          "large": "https://i.ibb.co/sp6p3Dm4/Hanami-Nature-s-Wrath-Showcase-png.png"
+        },
+        "name": "Hanami, Nature's Wrath Showcase",
+        "oracle_text": "Lands and Elementals you control have vigilance, trample, and reach.\nTechnique - {2}{g}{g}: Earthbend 3.",
         "power": "6",
         "toughness": "6",
         "type_line": "Legendary Creature — Elemental Spirit"
@@ -6804,6 +6861,21 @@
       }
     }
   },
+  "mystic visionaries alt": {
+    "default": "KPDH",
+    "printings": {
+      "KPDH": {
+        "image_uris": {
+          "large": "https://i.ibb.co/d0JdGM5T/Mystic-Visionaries-Alt-png.png"
+        },
+        "name": "Mystic Visionaries Alt",
+        "oracle_text": "{U}, {T}: Each player reveals the top card of their library. You may put the revealed cards into their owners' graveyards. If you don't, each player draws a card.",
+        "power": "{fontcolorwhite}1",
+        "toughness": "1",
+        "type_line": "Creature — Human Demon Druid"
+      }
+    }
+  },
   "namsan, heart of the honmoon": {
     "default": "KPDH",
     "printings": {
@@ -7075,6 +7147,19 @@
         "power": "3",
         "toughness": "2",
         "type_line": "Artifact — Vehicle"
+      }
+    }
+  },
+  "obscuring haze": {
+    "default": "JJK",
+    "printings": {
+      "JJK": {
+        "image_uris": {
+          "large": "https://i.ibb.co/DHzPnsRx/Obscuring-Haze-png.png"
+        },
+        "name": "Obscuring Haze",
+        "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nPrevent all damage that would be dealt this turn by creatures your opponents control.",
+        "type_line": "Instant"
       }
     }
   },
@@ -11043,7 +11128,7 @@
     "printings": {
       "STS": {
         "image_uris": {
-          "large": "https://i.ibb.co/PGf5gVyR/The-Watcher-Ascetic-png.png"
+          "large": "https://i.ibb.co/dsn2msSr/The-Watcher-Ascetic-png.png"
         },
         "name": "The Watcher, Ascetic",
         "oracle_text": "Double all damage that would be dealt to and by tapped permanents.\nWhenever you scry for the third time each turn, creatures you control gain your choice of first strike or vigilance until end of turn.\n{1}, {t} or {3}, {untap}: Scry 2.",

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-17</releasedate>
+        <set> v1.4<releasedate>2026-12-28</releasedate>
             <name>KPDH</name>
             <longname>Kpop Demon Hunters</longname>
             <settype>Custom</settype>
@@ -5956,6 +5956,84 @@ Whenever you cast a spell, choose up to one —
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://i.ibb.co/0y5ckwxf/Hullbreaker-Horror-png.png" picurl_large="https://i.ibb.co/0y5ckwxf/Hullbreaker-Horror-png.png">KPDH</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Celine, Trainer of Hunters</name>
+            <text>Double strike
+Arcane spells and Performer spells you cast cost {r} less to cast.  (This can reduce generic costs.) 
+Other Warriors you control get +1/+1.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{w}{w}{u}</manacost>
+                <cmc>3</cmc>
+                <colors>WU</colors>
+                <coloridentity>WUR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Warrior</type>
+                <pt>1/2</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/KcLxfZPW/Celine-Trainer-of-Hunters-png.png" picurl_large="https://i.ibb.co/ZRYzFsjx/Celine-Trainer-of-Hunters-png.png">KPDH</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Mystic Visionaries Alt</name>
+            <text>{U}, {T}: Each player reveals the top card of their library. You may put the revealed cards into their owners' graveyards. If you don't, each player draws a card.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{U}</manacost>
+                <cmc>1</cmc>
+                <colors>U</colors>
+                <coloridentity>U</coloridentity>
+                <maintype>Druid</maintype>
+                <type>Creature — Human Demon Druid</type>
+                <pt>{fontcolorwhite}1/1</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/d0JdGM5T/Mystic-Visionaries-Alt-png.png" picurl_large="https://i.ibb.co/C5skh8Hc/Mystic-Visionaries-Alt-png.png">KPDH</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Counterspell</name>
+            <text>Counter target spell.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{U}{U}</manacost>
+                <cmc>2</cmc>
+                <colors>U</colors>
+                <coloridentity>U</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/3yG4qNsk/Counterspell-png.png" picurl_large="https://i.ibb.co/rGTFS6tv/Counterspell-png.png">KPDH</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Doom Blade</name>
+            <text>Destroy target nonblack creature.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{B}</manacost>
+                <cmc>2</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://i.ibb.co/cKvhSvQV/Doom-Blade-png.png" picurl_large="https://i.ibb.co/rKt2RtHN/Doom-Blade-png.png">KPDH</set>
             <tablerow>1</tablerow>
             </card>
         <card>
