@@ -3667,25 +3667,6 @@ Partner—HUNTR/X</text>
             <tablerow>1</tablerow>
             </card>
         <card>
-            <name>HUNTR_X, Ft. the Fans Promo</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/PZfd2njd/HUNTR-X-Ft-the-Fans-Promo-png.png" picurl_large="https://i.ibb.co/PZfd2njd/HUNTR-X-Ft-the-Fans-Promo-png.png">KPDH</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
             <name>Sphinx of Uthuun (Tiger of the Hojak-do)</name>
             <text>Flying
 When this creature enters, reveal the top five cards of your library. An opponent separates those cards into two piles. Put one pile into your hand and the other into your graveyard.</text>
