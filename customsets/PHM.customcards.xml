@@ -25,7 +25,7 @@ Retrace  (You may cast this card from your graveyard by discarding a land card i
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/1f9DBGsd/Embrace-the-Unknown-png.png" picurl_large="https://i.ibb.co/hRKPrFXZ/Embrace-the-Unknown-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/embracetheunknown.e8ac31a092.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/embracetheunknown.cbd14be8ed.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/embracetheunknown.66f883032c.jpg">PHM</set>
             <tablerow>3</tablerow>
             </card>
         <card>
@@ -47,7 +47,7 @@ ability2:{name:Ability 3, {2}{u}: Create a 1/1 colorless Spacecraft artifact cre
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/4R7RcmK9/The-Hail-Mary-png.png" picurl_large="https://i.ibb.co/F4K49xmN/The-Hail-Mary-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thehailmary.0b7605b021.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/thehailmary.d8ff100156.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/thehailmary.2489c1be6e.jpg">PHM</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -67,7 +67,7 @@ Flashback {7}{R}</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/4DGBLLY/Ignite-the-Future-png.png" picurl_large="https://i.ibb.co/yM1LCCY/Ignite-the-Future-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/ignitethefuture.7feb0257d1.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/ignitethefuture.baf56f90a6.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/ignitethefuture.11f59f7d48.jpg">PHM</set>
             <tablerow>3</tablerow>
             </card>
         <card>
@@ -87,7 +87,7 @@ Create a Clue token.  (It's an artifact with "{2}, Sacrifice this token: Draw a 
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/x8q8py4B/Cunning-Maneuver-png.png" picurl_large="https://i.ibb.co/k626Rpdw/Cunning-Maneuver-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/cunningmaneuver.77de7ad1c7.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/cunningmaneuver.234f767673.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/cunningmaneuver.8b3796d276.jpg">PHM</set>
             <tablerow>1</tablerow>
             <related>Clue Token</related>
             </card>
@@ -109,7 +109,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/Wp2YmtQK/Ryland-Grace-Sentenced-to-Save-png.png" picurl_large="https://i.ibb.co/HpHk5d0g/Ryland-Grace-Sentenced-to-Save-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/rylandgracesentencedtosave.4c0d497dda.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/rylandgracesentencedtosave.e1a81c4e51.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/rylandgracesentencedtosave.a8e4b27e10.jpg">PHM</set>
             <tablerow>2</tablerow>
             <related>Clue Token</related>
             </card>
@@ -130,7 +130,7 @@ Draw three cards.</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/1f1jh7s8/Cathartic-Reunion-png.png" picurl_large="https://i.ibb.co/BVbFdc4q/Cathartic-Reunion-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/catharticreunion.5d3526b773.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/catharticreunion.4d56d87426.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/catharticreunion.b817b5814b.jpg">PHM</set>
             <tablerow>3</tablerow>
             </card>
         <card>
@@ -151,7 +151,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/cXy2bFL0/Rocky-Eridian-Engineer-png.png" picurl_large="https://i.ibb.co/84mPz5cq/Rocky-Eridian-Engineer-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/rockyeridianengineer.cf57ee387f.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/rockyeridianengineer.255696b7bc.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/rockyeridianengineer.6e281160e5.jpg">PHM</set>
             <tablerow>2</tablerow>
             <related>Junk Token</related>
             </card>
@@ -171,7 +171,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/dYnr7PZ/Break-Down-png.png" picurl_large="https://i.ibb.co/SCqPJtS/Break-Down-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/breakdown.ad4c447e3c.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/breakdown.70cedfc576.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/breakdown.cc8df2dc3a.jpg">PHM</set>
             <tablerow>1</tablerow>
             <related>Junk Token</related>
             </card>
@@ -191,7 +191,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/QvHNVtDv/Sol-Ring-png.png" picurl_large="https://i.ibb.co/PGWhy0DG/Sol-Ring-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/solring.b9408ac38d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/solring.61001341ff.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/solring.88df8c4117.jpg">PHM</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -210,7 +210,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/gLHzyxMn/Rapturous-Moment-png.png" picurl_large="https://i.ibb.co/YFYp2x7r/Rapturous-Moment-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/rapturousmoment.a938af7716.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/rapturousmoment.0bdb02b119.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/rapturousmoment.d95127351a.jpg">PHM</set>
             <tablerow>3</tablerow>
             </card>
         <card>
@@ -230,7 +230,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/yBkvfHRT/Ongoing-Investigation-png.png" picurl_large="https://i.ibb.co/Xk502c4B/Ongoing-Investigation-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/ongoinginvestigation.6323e634a5.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/ongoinginvestigation.889af29caa.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/ongoinginvestigation.b7aa9be57c.jpg">PHM</set>
             <tablerow>1</tablerow>
             <related>Clue Token</related>
             </card>
@@ -251,7 +251,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/ccG1WpPW/Magnifying-Glass-png.png" picurl_large="https://i.ibb.co/qMtdH4zH/Magnifying-Glass-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/magnifyingglass.efc289487f.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/magnifyingglass.cb0262f72b.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/magnifyingglass.78251f1c90.jpg">PHM</set>
             <tablerow>1</tablerow>
             <related>Clue Token</related>
             </card>
@@ -271,7 +271,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/G4NZPRhM/Uthros-Titanic-Godcore-Adrian-Storm-of-Salvation-png.png" picurl_large="https://i.ibb.co/RkdXHc56/Uthros-Titanic-Godcore-Adrian-Storm-of-Salvation-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/uthrostitanicgodcoreadrianstormofsalvation.f9229432a6.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/uthrostitanicgodcoreadrianstormofsalvation.6d6b5cf401.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/uthrostitanicgodcoreadrianstormofsalvation.ec372feb3f.jpg">PHM</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -290,7 +290,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/pjTXh5qL/Confront-the-Unknown-png.png" picurl_large="https://i.ibb.co/LdypNHKZ/Confront-the-Unknown-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/confronttheunknown.242b26f804.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/confronttheunknown.95bf4d4065.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/confronttheunknown.fbfd91d571.jpg">PHM</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -309,7 +309,7 @@ Partner—Save stars</text>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.ibb.co/ZRScFZDd/Lost-Days-png.png" picurl_large="https://i.ibb.co/NgrWJ4Bx/Lost-Days-png.png">PHM</set>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/lostdays.c7c22a7359.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/full/lostdays.b21ad347cb.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/PHM/thumb/lostdays.34ca85d2e7.jpg">PHM</set>
             <tablerow>1</tablerow>
             <related>Clue Token</related>
             </card>
