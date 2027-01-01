@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-29</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>SAC</name>
             <longname>Stormlight Archive Commander</longname>
             <settype>Custom</settype>
@@ -45,6 +45,25 @@ Equip {0}</text>
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/lightninggreaves.b2a1b0a432.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/full/lightninggreaves.10cb1e4a40.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/thumb/lightninggreaves.9cce25d0e7.jpg">SAC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Evolving Wilds</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/evolvingwilds.67933b909d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/full/evolvingwilds.ab736f6d35.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/thumb/evolvingwilds.3dfeeff3c4.jpg">SAC</set>
             <tablerow>1</tablerow>
             </card>
         <card>
@@ -180,25 +199,6 @@ Sacrifice this artifact: Draw a card.</text>
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/commanderssphere.685e6840ad.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/full/commanderssphere.ceb3b22eed.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/thumb/commanderssphere.6d72eae1af.jpg">SAC</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Evolving Wilds</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/evolvingwilds.67933b909d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/full/evolvingwilds.ab736f6d35.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/SAC/thumb/evolvingwilds.3dfeeff3c4.jpg">SAC</set>
             <tablerow>1</tablerow>
             </card>
         </cards>

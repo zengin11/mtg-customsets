@@ -1,91 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-28</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>ARC</name>
             <longname>Arcane</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Mel Medarda, Benefactor</name>
-            <text>If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.
-Whenever another artifact or creature you control dies, target opponent loses 1 life and you gain 1 life.
-Partner—State</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{2}{w}{b}</manacost>
-                <cmc>4</cmc>
-                <colors>WB</colors>
-                <coloridentity>WB</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Human Noble</type>
-                <pt>2/5</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/melmedardabenefactor.b5c7f908ed.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/melmedardabenefactor.1d51bf66eb.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/melmedardabenefactor.f9d95f76f2.jpg">ARC</set>
-            <tablerow>2</tablerow>
-            </card>
-        <card>
-            <name>Command Tower</name>
-            <text>{T}: Add one mana of any color in your commander's color identity.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Land</maintype>
-                <type>Land</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/commandtower.d3066c40a7.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/commandtower.38b3705b2c.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/commandtower.3bb322432c.jpg">ARC</set>
-            <tablerow>0</tablerow>
-            </card>
-        <card>
-            <name>Powerstone</name>
-            <text>{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Powerstone</maintype>
-                <type>Token Artifact — Powerstone</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/powerstone.745e73474d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/powerstone.2166e06ee6.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/powerstone.77c369b42f.jpg">ARC</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Mutagen</name>
-            <text>{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Mutagen</maintype>
-                <type>Token Artifact — Mutagen</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/mutagen.300938d75e.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/mutagen.fac5cc72b5.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/mutagen.2bc59dbf2f.jpg">ARC</set>
-            <tablerow>1</tablerow>
-            </card>
         <card>
             <name>Marcus, Corrupt Sheriff</name>
             <text>Mobilize 2
@@ -190,6 +112,27 @@ Noncreature artifact tokens you control are Equipment in addition to their other
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/ekkofirelightleader.6195ab2a97.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/ekkofirelightleader.bfad19ad6d.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/ekkofirelightleader.d62607ac1c.jpg">ARC</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Mel Medarda, Benefactor</name>
+            <text>If one or more tokens would be created under your control, those tokens plus an additional token of your choice among them are created instead.
+Whenever another artifact or creature you control dies, target opponent loses 1 life and you gain 1 life.
+Partner—State</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{2}{w}{b}</manacost>
+                <cmc>4</cmc>
+                <colors>WB</colors>
+                <coloridentity>WB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Noble</type>
+                <pt>2/5</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/melmedardabenefactor.b5c7f908ed.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/melmedardabenefactor.1d51bf66eb.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/melmedardabenefactor.f9d95f76f2.jpg">ARC</set>
             <tablerow>2</tablerow>
             </card>
         <card>
@@ -319,6 +262,44 @@ Partner—State, Strike</text>
             <tablerow>2</tablerow>
             </card>
         <card>
+            <name>Command Tower</name>
+            <text>{T}: Add one mana of any color in your commander's color identity.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Land</maintype>
+                <type>Land</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/commandtower.d3066c40a7.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/commandtower.38b3705b2c.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/commandtower.3bb322432c.jpg">ARC</set>
+            <tablerow>0</tablerow>
+            </card>
+        <card>
+            <name>Powerstone</name>
+            <text>{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Powerstone</maintype>
+                <type>Token Artifact — Powerstone</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/powerstone.745e73474d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/powerstone.2166e06ee6.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/powerstone.77c369b42f.jpg">ARC</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Heimerdinger, Guarded Inventor</name>
             <text>If an artifact an opponent controls would enter, instead put it into their graveyard unless that player pays {1}.
 Artifact spells you cast cost {1} less to cast.
@@ -361,6 +342,25 @@ Partner—Spite</text>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/jinxloosecannon.c2ee2d5fb7.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/jinxloosecannon.0841cb8b71.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/jinxloosecannon.31e8106080.jpg">ARC</set>
             <tablerow>2</tablerow>
             <related>Junk Token</related>
+            </card>
+        <card>
+            <name>Mutagen</name>
+            <text>{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Mutagen</maintype>
+                <type>Token Artifact — Mutagen</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/mutagen.300938d75e.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/full/mutagen.fac5cc72b5.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/ARC/thumb/mutagen.2bc59dbf2f.jpg">ARC</set>
+            <tablerow>1</tablerow>
             </card>
         </cards>
     </cockatrice_carddatabase>

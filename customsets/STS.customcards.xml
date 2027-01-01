@@ -1,34 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-28</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>STS</name>
             <longname>STS</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>The Watcher, Ascetic</name>
-            <text>Double all damage that would be dealt to and by tapped permanents.
-Whenever you scry for the third time each turn, creatures you control gain your choice of first strike or vigilance until end of turn.
-{1}, {t} or {3}, {untap}: Scry 2.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{u}{r}{w}</manacost>
-                <cmc>4</cmc>
-                <colors>WUR</colors>
-                <coloridentity>WUR</coloridentity>
-                <maintype>Creature</maintype>
-                <type>Legendary Creature - Vedalken Monk</type>
-                <pt>2/6</pt>
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/thewatcherascetic.fbb390b553.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/full/thewatcherascetic.dd3ebc61d8.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/thumb/thewatcherascetic.733b8ebd32.jpg">STS</set>
-            <tablerow>2</tablerow>
-            </card>
         <card>
             <name>The Regent, Heir of Stars</name>
             <text>Whenever you cast a noncreature spell with mana value 4 or greater, you get {e}{e}{e}.
@@ -149,6 +128,27 @@ If Osty would leave the battlefield, put him on the bottom of your library inste
                 <format-commander>legal</format-commander>
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/ostyhelpinghand.5571efc637.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/full/ostyhelpinghand.e396bd7ab4.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/thumb/ostyhelpinghand.b82521b75e.jpg">STS</set>
+            <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>The Watcher, Ascetic</name>
+            <text>Double all damage that would be dealt to and by tapped permanents.
+Whenever you scry for the third time each turn, creatures you control gain your choice of first strike or vigilance until end of turn.
+{1}, {t} or {3}, {untap}: Scry 2.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{u}{r}{w}</manacost>
+                <cmc>4</cmc>
+                <colors>WUR</colors>
+                <coloridentity>WUR</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Vedalken Monk</type>
+                <pt>2/6</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/thewatcherascetic.fbb390b553.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/full/thewatcherascetic.dd3ebc61d8.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/STS/thumb/thewatcherascetic.733b8ebd32.jpg">STS</set>
             <tablerow>2</tablerow>
             </card>
         </cards>

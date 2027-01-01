@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-29</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>Z11</name>
             <longname>Zengin11 Misc Customs</longname>
             <settype>Custom</settype>
@@ -29,7 +29,8 @@
             </card>
         <card>
             <name>Scylla, Hungering Jaws</name>
-            <text>At the beginning of each player's upkeep, that player must sacrifice six creatures or lose the game.</text>
+            <text>Deathtouch, defender
+At the beginning of each opponent's end step, if that player attacked you this turn, they sacrifice six creatures.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
@@ -204,7 +205,7 @@ Warring Triad</text>
             </card>
         <card>
             <name>Bare-knuckle Brawl</name>
-            <text>Choose target creature you control and target creature you don't. Each deals damage equal to its base power to the other. If one takes damage in this way greater than the its base toughness, destroy it.</text>
+            <text>Choose target creature you control and target creature you don't. Each deals damage equal to its base power to the other. When a creature takes damage this way greater than its base toughness, destroy it.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
@@ -304,7 +305,7 @@ Warring Triad</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{u}{b}</manacost>
-                <cmc>3</cmc>
+                <cmc>2</cmc>
                 <colors>UB</colors>
                 <coloridentity>UB</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -375,8 +376,8 @@ Warring Triad</text>
             </card>
         <card>
             <name>Charybdis, Voracious Maelstrom</name>
-            <text>Defender
-At the beginning of each upkeep, Charybdis fights three target creatures.</text>
+            <text>Hexproof, defender
+At the beginning of each opponent's end step, if that player didn't attack you this turn, Charybdis fights each creature they control.</text>
             <prop>
                 <layout>normal</layout>
                 <side>front</side>
@@ -386,7 +387,7 @@ At the beginning of each upkeep, Charybdis fights three target creatures.</text>
                 <coloridentity>UG</coloridentity>
                 <maintype>Creature</maintype>
                 <type>Legendary Creature - Kraken</type>
-                <pt>6/12</pt>
+                <pt>3/20</pt>
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>

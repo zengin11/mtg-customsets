@@ -1,32 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-11-28</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>NGO</name>
             <longname>Ninjago</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Fell</name>
-            <text>Destroy target creature.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{B}</manacost>
-                <cmc>2</cmc>
-                <colors>B</colors>
-                <coloridentity>B</coloridentity>
-                <maintype>Sorcery</maintype>
-                <type>Sorcery</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/fell.205744454d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/full/fell.01f4d35283.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/thumb/fell.36fde26ff7.jpg">NGO</set>
-            <tablerow>3</tablerow>
-            </card>
         <card>
             <name>Venomari Seer</name>
             <text>When this creature enters, surveil 2.
@@ -76,7 +57,7 @@ Flying, first strike</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}{w}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>W</colors>
                 <coloridentity>W</coloridentity>
                 <maintype>Creature</maintype>
@@ -137,7 +118,7 @@ Flying, trample</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}{b}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>B</colors>
                 <coloridentity>B</coloridentity>
                 <maintype>Creature</maintype>
@@ -363,7 +344,7 @@ Menace</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}</manacost>
-                <cmc>1</cmc>
+                <cmc>0</cmc>
                 <colors />
                 <coloridentity />
                 <maintype>Creature</maintype>
@@ -413,6 +394,25 @@ Menace</text>
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/mistcloakedherald.0231a1d787.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/full/mistcloakedherald.978c2b35b3.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/thumb/mistcloakedherald.2a6386e2f6.jpg">NGO</set>
             <tablerow>1</tablerow>
+            </card>
+        <card>
+            <name>Fell</name>
+            <text>Destroy target creature.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{B}</manacost>
+                <cmc>2</cmc>
+                <colors>B</colors>
+                <coloridentity>B</coloridentity>
+                <maintype>Sorcery</maintype>
+                <type>Sorcery</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/fell.205744454d.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/full/fell.01f4d35283.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/NGO/thumb/fell.36fde26ff7.jpg">NGO</set>
+            <tablerow>3</tablerow>
             </card>
         <card>
             <name>Triton Shorestalker</name>
@@ -603,7 +603,7 @@ Flying, vigilance</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}{u}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>U</colors>
                 <coloridentity>U</coloridentity>
                 <maintype>Creature</maintype>
@@ -866,7 +866,7 @@ Flying, haste</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}{r}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>R</colors>
                 <coloridentity>R</coloridentity>
                 <maintype>Creature</maintype>

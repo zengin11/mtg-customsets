@@ -1,51 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-29</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>BTL</name>
             <longname>Bellonarra: The Last War</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Sheer Tenacity</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/sheertenacity.213274e361.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/full/sheertenacity.fbff859abb.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/thumb/sheertenacity.bda846a50b.jpg">BTL</set>
-            <tablerow>1</tablerow>
-            </card>
-        <card>
-            <name>Justified Immolation</name>
-            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost />
-                <cmc>0</cmc>
-                <colors />
-                <coloridentity />
-                <maintype>Unknown</maintype>
-                <type>Unknown</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/justifiedimmolation.2ac65022ab.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/full/justifiedimmolation.03699f4298.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/thumb/justifiedimmolation.466f875fb3.jpg">BTL</set>
-            <tablerow>1</tablerow>
-            </card>
         <card>
             <name>Soldier Token 3</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
@@ -1016,7 +978,7 @@ Remove a charge counter from this creature: Remove up to two counters from targe
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{W}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>W</colors>
                 <coloridentity>W</coloridentity>
                 <maintype>Creature</maintype>
@@ -2920,6 +2882,25 @@ Whenever this creature crews a Vehicle, that Vehicle gains trample until end of 
             <tablerow>2</tablerow>
             </card>
         <card>
+            <name>Sheer Tenacity</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/sheertenacity.213274e361.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/full/sheertenacity.fbff859abb.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/thumb/sheertenacity.bda846a50b.jpg">BTL</set>
+            <tablerow>1</tablerow>
+            </card>
+        <card>
             <name>Ready for Anything</name>
             <text>Target creature or Vehicle you control gains reach, trample, hexproof, and indestructible until end of turn. If it isn't a creature, it becomes an artifact creature until end of turn. Otherwise, draw a card.</text>
             <prop>
@@ -3344,6 +3325,25 @@ Whenever a permanent you control leaves the battlefield, [do something with coun
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/confessorgeneral.a6173076e7.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/full/confessorgeneral.fd5dee348f.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/thumb/confessorgeneral.1f47721825.jpg">BTL</set>
             <tablerow>2</tablerow>
+            </card>
+        <card>
+            <name>Justified Immolation</name>
+            <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost />
+                <cmc>0</cmc>
+                <colors />
+                <coloridentity />
+                <maintype>Unknown</maintype>
+                <type>Unknown</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/justifiedimmolation.2ac65022ab.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/full/justifiedimmolation.03699f4298.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/btl/thumb/justifiedimmolation.466f875fb3.jpg">BTL</set>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>The Z-55 Executor, "Angel"</name>
@@ -3944,7 +3944,7 @@ Ace 6  (This creature crews Vehicles as though its power were 6 greater.) </text
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
+            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg" picurl_thumb="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
             <tablerow>2</tablerow>
             <related attach="transform">First Rout of the Second Lance</related>
             </card>
@@ -4024,7 +4024,7 @@ Ace 6  (This creature crews Vehicles as though its power were 6 greater.) </text
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
+            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg" picurl_thumb="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
             <tablerow>3</tablerow>
             <related attach="transform">Booker's Gambit</related>
             </card>
@@ -4084,7 +4084,7 @@ Ace 6  (This creature crews Vehicles as though its power were 6 greater.) </text
                 <loyalty />
                 <format-commander>legal</format-commander>
                 </prop>
-            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
+            <set rarity="NA" picurl="https://i.imgur.com/aPmgJS2.jpeg" picurl_large="https://i.imgur.com/aPmgJS2.jpeg" picurl_thumb="https://i.imgur.com/aPmgJS2.jpeg">BTL</set>
             <tablerow>3</tablerow>
             <related attach="transform">Pointed Negotiations</related>
             </card>

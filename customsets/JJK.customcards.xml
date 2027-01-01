@@ -1,33 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-28</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>JJK</name>
             <longname>Jujutsu Kaisen</longname>
             <settype>Custom</settype>
             </set>
         </sets>
     <cards>
-        <card>
-            <name>Obscuring Haze</name>
-            <text>If you control a commander, you may cast this spell without paying its mana cost.
-Prevent all damage that would be dealt this turn by creatures your opponents control.</text>
-            <prop>
-                <layout>normal</layout>
-                <side>front</side>
-                <manacost>{1}{g}</manacost>
-                <cmc>2</cmc>
-                <colors>G</colors>
-                <coloridentity>G</coloridentity>
-                <maintype>Instant</maintype>
-                <type>Instant</type>
-                <pt />
-                <loyalty />
-                <format-commander>legal</format-commander>
-                </prop>
-            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/obscuringhaze.88aec29dda.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/full/obscuringhaze.7abf558673.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/thumb/obscuringhaze.6922ad575e.jpg">JJK</set>
-            <tablerow>1</tablerow>
-            </card>
         <card>
             <name>Multani, Maro-Sorcerer (Hanami, Maro-Sorcerer)</name>
             <text>Zengin must have deleted the save file for this one. Go yell at him, but not too loud; it was definitely an accident.</text>
@@ -233,7 +213,7 @@ When this enchantment leaves the battlefield, destroy target creature.</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{R}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>R</colors>
                 <coloridentity>R</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -504,6 +484,26 @@ Persist  (When this creature dies, if it had no -1/-1 counters on it, return it 
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/predatorshour.a6f5e6751a.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/full/predatorshour.609f1b8974.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/thumb/predatorshour.d34d6ebcb8.jpg">JJK</set>
             <tablerow>3</tablerow>
+            </card>
+        <card>
+            <name>Obscuring Haze</name>
+            <text>If you control a commander, you may cast this spell without paying its mana cost.
+Prevent all damage that would be dealt this turn by creatures your opponents control.</text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{g}</manacost>
+                <cmc>2</cmc>
+                <colors>G</colors>
+                <coloridentity>G</coloridentity>
+                <maintype>Instant</maintype>
+                <type>Instant</type>
+                <pt />
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/obscuringhaze.88aec29dda.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/full/obscuringhaze.7abf558673.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/thumb/obscuringhaze.6922ad575e.jpg">JJK</set>
+            <tablerow>1</tablerow>
             </card>
         <card>
             <name>Choso, Death Painting</name>
@@ -2904,7 +2904,7 @@ Fabricate 1  (When Mechamaru enters the battlefield, you may put a +1/+1 counter
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{x}{ur}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>UR</colors>
                 <coloridentity>UR</coloridentity>
                 <maintype>Creature</maintype>
@@ -2944,7 +2944,7 @@ Fireball deals X damage divided evenly, rounded down, among any number of target
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{R}</manacost>
-                <cmc>2</cmc>
+                <cmc>1</cmc>
                 <colors>R</colors>
                 <coloridentity>R</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -3179,6 +3179,26 @@ Disaster Radius deals X damage to each creature your opponents control, where X 
                 </prop>
             <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/disasterradius.2fff62074c.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/full/disasterradius.2715a70f9f.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/thumb/disasterradius.f19f7aa371.jpg">JJK</set>
             <tablerow>3</tablerow>
+            </card>
+        <card>
+            <name>Shoko Ieiri, Medic Alt</name>
+            <text>Technique - {t}: Remove any number of counters from target creature you control.  (Whenever Shoko attacks, you may activate one of her techmiques once without paying its costs.) 
+Technique - {t}: Target creature gains persist until end of turn.  (When it dies this turn, if it had no - 1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.) </text>
+            <prop>
+                <layout>normal</layout>
+                <side>front</side>
+                <manacost>{1}{wb}</manacost>
+                <cmc>2</cmc>
+                <colors>WB</colors>
+                <coloridentity>WB</coloridentity>
+                <maintype>Creature</maintype>
+                <type>Legendary Creature - Human Sorcerer</type>
+                <pt>1/1</pt>
+                <loyalty />
+                <format-commander>legal</format-commander>
+                </prop>
+            <set rarity="NA" picurl="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/shokoieirimedicalt.2c79f2ce37.jpg" picurl_large="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/full/shokoieirimedicalt.635e66b340.png" picurl_thumb="https://pub-bb3840f63d3e48ddadcbd9728ac401bf.r2.dev/JJK/thumb/shokoieirimedicalt.68fd952259.jpg">JJK</set>
+            <tablerow>2</tablerow>
             </card>
         <card>
             <name>Simple Domain</name>

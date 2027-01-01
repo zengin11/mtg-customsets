@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <cockatrice_carddatabase version="4">
     <sets>
-        <set> v1.4<releasedate>2026-12-29</releasedate>
+        <set> v1.4<releasedate>2026-12-31</releasedate>
             <name>KPDH</name>
             <longname>Kpop Demon Hunters</longname>
             <settype>Custom</settype>
@@ -396,7 +396,7 @@ Partner—HUNTR/X</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{U}{B}</manacost>
-                <cmc>3</cmc>
+                <cmc>2</cmc>
                 <colors>UB</colors>
                 <coloridentity>UB</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -890,7 +890,7 @@ Whenever Celine attacks, defending player reveals their hand and the top card of
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{W}{W}</manacost>
-                <cmc>3</cmc>
+                <cmc>2</cmc>
                 <colors>W</colors>
                 <coloridentity>W</coloridentity>
                 <maintype>Instant</maintype>
@@ -4287,7 +4287,7 @@ Miracle {X}{R}  (You may reveal this card as you draw it if it's the first card 
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{X}{R}</manacost>
-                <cmc>3</cmc>
+                <cmc>1</cmc>
                 <colors>R</colors>
                 <coloridentity>R</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -4826,7 +4826,7 @@ Equip {2}</text>
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{U}{U}</manacost>
-                <cmc>3</cmc>
+                <cmc>2</cmc>
                 <colors>U</colors>
                 <coloridentity>U</coloridentity>
                 <maintype>Sorcery</maintype>
@@ -5723,7 +5723,7 @@ Sacrifice a creature: Target player reveals the top card of their library. You m
                 <layout>normal</layout>
                 <side>front</side>
                 <manacost>{X}{u}{r}</manacost>
-                <cmc>3</cmc>
+                <cmc>2</cmc>
                 <colors>UR</colors>
                 <coloridentity>UR</coloridentity>
                 <maintype>Enchantment</maintype>
